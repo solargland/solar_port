@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌍 全球主流社交媒体【早报】(2026-11-29)</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: rgba(30, 41, 59, 0.7);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-gradient: linear-gradient(135deg, #38bdf8, #818cf8);
+      --gold: #fbbf24;
+      --silver: #cbd5e1;
+      --bronze: #f97316;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background-color: var(--bg);
+      background-image: radial-gradient(at 0% 0%, rgba(56, 189, 248, 0.12) 0px, transparent 50%),
+                        radial-gradient(at 100% 100%, rgba(129, 140, 248, 0.1) 0px, transparent 50%);
+      color: var(--text-main);
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      padding: 2rem 1rem;
+      background: var(--card-bg);
+      border-radius: 16px;
+      border: 1px solid var(--card-border);
+      backdrop-filter: blur(12px);
+    }
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.8rem;
+    }
+    .meta-bar {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+    .meta-badge {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 0.3rem 0.8rem;
+      border-radius: 9999px;
+      border: 1px solid var(--card-border);
+    }
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .search-box {
+      width: 100%;
+      padding: 0.85rem 1.25rem;
+      border-radius: 12px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      color: var(--text-main);
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-box:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+    }
+    .filter-tabs {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      padding: 0.5rem 1.1rem;
+      border-radius: 8px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .tab-btn:hover, .tab-btn.active {
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 600;
+      border-color: var(--accent);
+    }
+    .country-section {
+      margin-bottom: 3rem;
+    }
+    .country-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.8rem;
+    }
+    .platforms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.5rem;
+    }
+    .platform-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    }
+    .platform-header {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid var(--card-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .news-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+    .news-item {
+      display: flex;
+      gap: 0.8rem;
+      align-items: flex-start;
+      padding: 0.5rem 0.6rem;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.02);
+      transition: background 0.2s, transform 0.2s;
+    }
+    .news-item:hover {
+      background: rgba(255, 255, 255, 0.06);
+      transform: translateX(4px);
+    }
+    .rank-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--text-muted);
+    }
+    .rank-1 { background: var(--gold); color: #000; box-shadow: 0 0 10px rgba(251, 191, 36, 0.4); }
+    .rank-2 { background: var(--silver); color: #000; }
+    .rank-3 { background: var(--bronze); color: #fff; }
+    .news-content {
+      flex: 1;
+      min-width: 0;
+    }
+    .news-title {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      word-break: break-word;
+      display: block;
+      transition: color 0.2s;
+    }
+    .news-title:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .news-extra {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+    .news-summary {
+      font-size: 0.8rem;
+      color: #94a3b8;
+      margin-top: 0.3rem;
+      border-left: 2px solid rgba(255, 255, 255, 0.1);
+      padding-left: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      margin-top: 4rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🌍 全球主流社交媒体【早报】Top 5</h1>
+      <div class="meta-bar">
+        <span class="meta-badge">📅 日期: 2026-11-29</span>
+        <span class="meta-badge">⏰ 采集时间: 2026-11-29 05:45:40 (早报)</span>
+        <span class="meta-badge">📊 总归集条目: 95</span>
+      </div>
+    </header>
+
+    <div class="controls">
+      <input type="text" id="searchInput" class="search-box" placeholder="🔍 搜索热搜话题、国家、平台或关键词...">
+      <div class="filter-tabs" id="filterTabs">
+        <button class="tab-btn active" data-filter="all">全部国家/区域</button>
+      </div>
+    </div>
+
+    <main id="newsContainer"></main>
+
+    <footer>
+      <p>© 2026 Global Daily Social News Crawler • 自动调度生成</p>
+    </footer>
+  </div>
+
+  <script>
+    const rawData = {"美国": {"主流权威要闻": [{"country": "美国", "platform": "主流权威要闻", "rank": 1, "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake - BBC", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11X0dkTTREaEgxWms3ZTRqSTMtODIwTk1RRktVZU0zdWlkUGxJX1NRN3RZQmJFR1d1V19RQ0dLN3NFWUp6R2JVY2ZCMks0a3E2eXN1RVJBTXVrenM?oc=5", "extra": "媒体: BBC | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: BBC）"}, {"country": "美国", "platform": "主流权威要闻", "rank": 2, "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government - The Washington Post", "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2hwbjZiSXVVR0lVbHVoQV9wODREYlE5eFRhN0czMV9QSFMwMkh3UjZ2ZnhpLXFNMXZNcm9HTFQwX3F4RU40czF4dFBtdFVweG9faHJqeXdwcnNsUS1fTmJTbTJCOWFoVmRZck9hbHpCQzJReGYyNFozRFlJem95YmdWYkl2bVhrYWtjSUJPSW1lNjVTNmNSTlVfUGpLUjlIa3p5eVhSN3dwSF94b0xFRWxuVlpRcVZQOFg1MQ?oc=5", "extra": "媒体: The Washington Post | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: The Washington Post）"}, {"country": "美国", "platform": "主流权威要闻", "rank": 3, "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa - AP News", "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0pMM1FXOUZzbnVIRGo0NXFFb1I0UjhYdFlpNmlqSlZ1Tk41bmVXS2NrY0V1bkRJOUVkdkhvelVZazZZLURCVmxBbThXUVNCMzdhRzYzRC04V0djTllKanltajRkVURTejZLV2pseE9HT0pVaktnTHhkNUlaRDRaWXBYeUdZa2lDdjRXMw?oc=5", "extra": "媒体: AP News | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: AP News）"}, {"country": "美国", "platform": "主流权威要闻", "rank": 4, "title": "Spain heads to polls with far right in sight of power - Reuters", "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5", "extra": "媒体: Reuters | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: Reuters）"}, {"country": "美国", "platform": "主流权威要闻", "rank": 5, "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York - NPR", "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1Q4RXlOT0lPZGFJZDBxeVg2dURvb3NaMmxyakRSd2JQbXVyemVLVUFJRjJUQlVxUV85dkM5SWZhRWZ2aHI5bFhTclEyN2dmcVdSQUNYZExJX0xheHBjTG9CbDdCdzBhRzgyVEJyaC04cnJMOHF1cExRNGRid0tmbTJtalQzSmVJbjZ4dThXMnRMRVhxTGc?oc=5", "extra": "媒体: NPR | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: NPR）"}], "Google 每日热搜": [{"country": "美国", "platform": "Google 每日热搜", "rank": 1, "title": "sherrod brown", "url": "https://www.nbcnews.com/politics/2026-elections/louisiana-house-results", "extra": "热搜量: 500+", "summary": "关联焦点报道: Louisiana U.S. House Midterm Election 2026: Live Results"}, {"country": "美国", "platform": "Google 每日热搜", "rank": 2, "title": "emma stone", "url": "https://allhiphop.com/?p=6164855", "extra": "热搜量: 1000+", "summary": "关联焦点报道: Druski Reveals Emma Stone’s Advice For His First Night Hosting SNL"}, {"country": "美国", "platform": "Google 每日热搜", "rank": 3, "title": "john wick", "url": "https://www.cbr.com/john-wick-confirms-new-timeline-for-sequel/", "extra": "热搜量: 500+", "summary": "关联焦点报道: John Wick Confirms Historic Timeline Shift for Its Brand-New Sequel"}, {"country": "美国", "platform": "Google 每日热搜", "rank": 4, "title": "iowa football", "url": "https://www.cbssports.com/college-football/news/college-football-winners-losers-ucla-iowa-surge/", "extra": "热搜量: 10000+", "summary": "关联焦点报道: College football winners, losers: Jeremiah Smith, Ohio State obliterate Michigan; UCLA melts down"}, {"country": "美国", "platform": "Google 每日热搜", "rank": 5, "title": "winter storm warning", "url": "https://www.9news.com/article/weather/weather-impact/powerful-and-dynamic-storm-brings-wind-cold-and-snow-to-colorado/73-46df11c4-85c6-4540-9a3d-fb8ebf455e65", "extra": "热搜量: 5000+", "summary": "关联焦点报道: 'Powerful and dynamic' storm brings wind, cold and snow to Colorado"}], "X (Twitter) 趋势": [{"country": "美国", "platform": "X (Twitter) 趋势", "rank": 1, "title": "Bama", "url": "https://x.com/search?q=Bama", "extra": "推文讨论量: 36K", "summary": "X (Twitter) 美国 地区实时热门话题榜第 1 位"}, {"country": "美国", "platform": "X (Twitter) 趋势", "rank": 2, "title": "Auburn", "url": "https://x.com/search?q=Auburn", "extra": "推文讨论量: 47K", "summary": "X (Twitter) 美国 地区实时热门话题榜第 2 位"}, {"country": "美国", "platform": "X (Twitter) 趋势", "rank": 3, "title": "Indiana", "url": "https://x.com/search?q=Indiana", "extra": "推文讨论量: 35K", "summary": "X (Twitter) 美国 地区实时热门话题榜第 3 位"}, {"country": "美国", "platform": "X (Twitter) 趋势", "rank": 4, "title": "#SurvivorSeries", "url": "https://x.com/search?q=%23SurvivorSeries", "extra": "推文讨论量: 134K", "summary": "X (Twitter) 美国 地区实时热门话题榜第 4 位"}, {"country": "美国", "platform": "X (Twitter) 趋势", "rank": 5, "title": "Washington", "url": "https://x.com/search?q=Washington", "extra": "推文讨论量: 80K", "summary": "X (Twitter) 美国 地区实时热门话题榜第 5 位"}], "Reddit (r/news)": []}, "中国": {"哔哩哔哩热搜": [{"country": "中国", "platform": "哔哩哔哩热搜", "rank": 1, "title": "神23神24航天员完成在轨交接", "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E23%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5", "extra": "B站热门话题", "summary": "Bilibili 搜索实时热门热词榜第 1 位"}, {"country": "中国", "platform": "哔哩哔哩热搜", "rank": 2, "title": "IG官宣Assum选手离队", "url": "https://search.bilibili.com/all?keyword=IG%E5%AE%98%E5%AE%A3Assum%E9%80%89%E6%89%8B%E7%A6%BB%E9%98%9F", "extra": "B站热门话题", "summary": "Bilibili 搜索实时热门热词榜第 2 位"}, {"country": "中国", "platform": "哔哩哔哩热搜", "rank": 3, "title": "华语辩坛老友赛", "url": "https://search.bilibili.com/all?keyword=%E5%8D%8E%E8%AF%AD%E8%BE%A9%E5%9D%9B%E8%80%81%E5%8F%8B%E8%B5%9B", "extra": "B站热门话题", "summary": "Bilibili 搜索实时热门热词榜第 3 位"}, {"country": "中国", "platform": "哔哩哔哩热搜", "rank": 4, "title": "曼联再丢4球濒临垫底如何自救", "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%94%E5%86%8D%E4%B8%A24%E7%90%83%E6%BF%92%E4%B8%B4%E5%9E%AB%E5%BA%95%E5%A6%82%E4%BD%95%E8%87%AA%E6%95%91", "extra": "B站热门话题", "summary": "Bilibili 搜索实时热门热词榜第 4 位"}, {"country": "中国", "platform": "哔哩哔哩热搜", "rank": 5, "title": "小孩曾卓君进入SWC决赛", "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%AD%A9%E6%9B%BE%E5%8D%93%E5%90%9B%E8%BF%9B%E5%85%A5SWC%E5%86%B3%E8%B5%9B", "extra": "B站热门话题", "summary": "Bilibili 搜索实时热门热词榜第 5 位"}], "微博热搜": [{"country": "中国", "platform": "微博热搜", "rank": 1, "title": "国考难度", "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E9%9A%BE%E5%BA%A6", "extra": "热度: 1875252 | 热", "summary": "国考难度"}, {"country": "中国", "platform": "微博热搜", "rank": 2, "title": "iPhoneDuo直播中爆屏", "url": "https://s.weibo.com/weibo?q=iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F", "extra": "热度: 1558610", "summary": "iPhoneDuo直播中爆屏"}, {"country": "中国", "platform": "微博热搜", "rank": 3, "title": "来自天宫的礼物即将抵达地球", "url": "https://s.weibo.com/weibo?q=%E6%9D%A5%E8%87%AA%E5%A4%A9%E5%AE%AB%E7%9A%84%E7%A4%BC%E7%89%A9%E5%8D%B3%E5%B0%86%E6%8A%B5%E8%BE%BE%E5%9C%B0%E7%90%83", "extra": "热度: 1089708", "summary": "来自天宫的礼物即将抵达地球"}, {"country": "中国", "platform": "微博热搜", "rank": 4, "title": "乘风2027 文吉儿", "url": "https://s.weibo.com/weibo?q=%E4%B9%98%E9%A3%8E2027%20%E6%96%87%E5%90%89%E5%84%BF", "extra": "热度: 973704 | 新", "summary": "乘风2027 文吉儿"}, {"country": "中国", "platform": "微博热搜", "rank": 5, "title": "老板让我和分酒器滚出去", "url": "https://s.weibo.com/weibo?q=%E8%80%81%E6%9D%BF%E8%AE%A9%E6%88%91%E5%92%8C%E5%88%86%E9%85%92%E5%99%A8%E6%BB%9A%E5%87%BA%E5%8E%BB", "extra": "热度: 657611 | 新", "summary": "老板让我和分酒器滚出去"}], "百度热搜": []}, "俄罗斯": {"俄新社 (RIA Novosti)": [{"country": "俄罗斯", "platform": "俄新社 (RIA Novosti)", "rank": 1, "title": "В Брянской области силы ПВО уничтожили 417 беспилотников за сутки", "url": "https://ria.ru/20261129/kovalchuk-2134687515.html", "extra": "发布时间: Sun, 29 Nov 2026", "summary": "俄罗斯国家通讯社（俄新社）实时焦点"}, {"country": "俄罗斯", "platform": "俄新社 (RIA Novosti)", "rank": 2, "title": "Украинская полиция принудительно вывозила детей из семей в Димитрове", "url": "https://ria.ru/20261129/dimitrov-2134687222.html", "extra": "发布时间: Sun, 29 Nov 2026", "summary": "俄罗斯国家通讯社（俄新社）实时焦点"}, {"country": "俄罗斯", "platform": "俄新社 (RIA Novosti)", "rank": 3, "title": "Силы ПВО уничтожили 1017 украинских дронов за ночь", "url": "https://ria.ru/20261129/pvo--2134687116.html", "extra": "发布时间: Sun, 29 Nov 2026", "summary": "俄罗斯国家通讯社（俄新社）实时焦点"}, {"country": "俄罗斯", "platform": "俄新社 (RIA Novosti)", "rank": 4, "title": "Названы самые популярные у россиян направления для зимнего отдыха", "url": "https://ria.ru/20261129/otdykh-2134686715.html", "extra": "发布时间: Sun, 29 Nov 2026", "summary": "俄罗斯国家通讯社（俄新社）实时焦点"}, {"country": "俄罗斯", "platform": "俄新社 (RIA Novosti)", "rank": 5, "title": "Россия стала второй среди стран G20 по доступности десятка яиц", "url": "https://ria.ru/20261129/g20-2134686242.html", "extra": "发布时间: Sun, 29 Nov 2026", "summary": "俄罗斯国家通讯社（俄新社）实时焦点"}], "Lenta.ru (俄罗斯门户热榜)": [{"country": "俄罗斯", "platform": "Lenta.ru (俄罗斯门户热榜)", "rank": 1, "title": "«Позволит доходам угнаться за ростом цен». В России снова призвали ввести тринадцатую пенсию", "url": "https://lenta.ru/news/2026/11/29/long-pozvolit-dohodam-ugnatsya-za-rostom-tsen-v-rossii-snova-prizvali-vvesti-trinadtsatuyu-pensiyu/", "extra": "分类: Экономика", "summary": "Lenta.ru 俄罗斯全网高关注度热点第 1 位"}, {"country": "俄罗斯", "platform": "Lenta.ru (俄罗斯门户热榜)", "rank": 2, "title": "Российские войска атаковали сухогруз с грузами двойного назначения в Черном море", "url": "https://lenta.ru/news/2026/11/29/rossiyskie-voyska-atakovali-suhogruz-s-gruzami-dvoynogo-naznacheniya-v-chernom-more/", "extra": "分类: Россия", "summary": "Lenta.ru 俄罗斯全网高关注度热点第 2 位"}, {"country": "俄罗斯", "platform": "Lenta.ru (俄罗斯门户热榜)", "rank": 3, "title": "Российские войска поразили производящие боеприпасы для ВСУ цеха табачной фабрики", "url": "https://lenta.ru/news/2026/11/29/rossiyskie-voyska-porazili-proizvodyaschie-boepripasy-dlya-vsu-tseha-tabachnoy-fabriki/", "extra": "分类: Россия", "summary": "Lenta.ru 俄罗斯全网高关注度热点第 3 位"}, {"country": "俄罗斯", "platform": "Lenta.ru (俄罗斯门户热榜)", "rank": 4, "title": "Ученый сравнил механизм солнечных вспышек с электрическими пробоями в бытовых приборах", "url": "https://lenta.ru/news/2026/11/29/uchenyy-sravnil-mehanizm-solnechnyh-vspyshek-s-elektricheskimi-proboyami-v-bytovyh-priborah/", "extra": "分类: Наука и техника", "summary": "Lenta.ru 俄罗斯全网高关注度热点第 4 位"}, {"country": "俄罗斯", "platform": "Lenta.ru (俄罗斯门户热榜)", "rank": 5, "title": "В российском регионе женщина пострадала из-за попадания дрона в жилой дом", "url": "https://lenta.ru/news/2026/11/29/v-rossiyskom-regione-zhenschina-postradala-iz-za-popadaniya-drona-v-zhiloy-dom/", "extra": "分类: Россия", "summary": "Lenta.ru 俄罗斯全网高关注度热点第 5 位"}], "塔斯社 (TASS)": [{"country": "俄罗斯", "platform": "塔斯社 (TASS)", "rank": 1, "title": "Капитан \"Адмирала\" Шулак выбыл на три недели из-за травмы", "url": "https://tass.ru/sport/28365993", "extra": "塔斯社国家通讯社", "summary": "В нынешнем сезоне защитник набрал 15 очков в 28 матчах"}, {"country": "俄罗斯", "platform": "塔斯社 (TASS)", "rank": 2, "title": "Josei Jishin: Трамп проигнорировал премьера Японии на саммите АТЭС", "url": "https://tass.ru/mezhdunarodnaya-panorama/28365979", "extra": "塔斯社国家通讯社", "summary": "Еженедельник обратил внимание, как во время мероприятия Санаэ Такаити подошла к президенту США и похлопала его по пле..."}, {"country": "俄罗斯", "platform": "塔斯社 (TASS)", "rank": 3, "title": "Гол Грицюка помог \"Нью-Джерси\" обыграть \"Виннипег\" в матче НХЛ", "url": "https://tass.ru/sport/28365989", "extra": "塔斯社国家通讯社", "summary": "Встреча завершилась со счетом 2:1"}, {"country": "俄罗斯", "platform": "塔斯社 (TASS)", "rank": 4, "title": "Над Брянской областью за сутки сбили 417 БПЛА", "url": "https://tass.ru/proisshestviya/28365985", "extra": "塔斯社国家通讯社", "summary": "Беспилотники были самолетного типа"}, {"country": "俄罗斯", "platform": "塔斯社 (TASS)", "rank": 5, "title": "Явка на выборах в местные собрания Казахстана к 10:00 составила 12,31%", "url": "https://tass.ru/mezhdunarodnaya-panorama/28365977", "extra": "塔斯社国家通讯社", "summary": "Самую высокую явку выявили в Актюбинской и Кызылординской областях"}]}, "英国": {"X (Twitter) 趋势": [{"country": "英国", "platform": "X (Twitter) 趋势", "rank": 1, "title": "#SurvivorSeries", "url": "https://x.com/search?q=%23SurvivorSeries", "extra": "推文讨论量: 132K", "summary": "X (Twitter) 英国 地区实时热门话题榜第 1 位"}, {"country": "英国", "platform": "X (Twitter) 趋势", "rank": 2, "title": "The Rock", "url": "https://x.com/search?q=The%20Rock", "extra": "推文讨论量: 75K", "summary": "X (Twitter) 英国 地区实时热门话题榜第 2 位"}, {"country": "英国", "platform": "X (Twitter) 趋势", "rank": 3, "title": "Rey Mysterio", "url": "https://x.com/search?q=Rey%20Mysterio", "extra": "推文讨论量: 15K", "summary": "X (Twitter) 英国 地区实时热门话题榜第 3 位"}, {"country": "英国", "platform": "X (Twitter) 趋势", "rank": 4, "title": "#MUNBRE", "url": "https://x.com/search?q=%23MUNBRE", "extra": "推文讨论量: 20K", "summary": "X (Twitter) 英国 地区实时热门话题榜第 4 位"}, {"country": "英国", "platform": "X (Twitter) 趋势", "rank": 5, "title": "Brentford", "url": "https://x.com/search?q=Brentford", "extra": "推文讨论量: 139K", "summary": "X (Twitter) 英国 地区实时热门话题榜第 5 位"}], "Google 每日热搜": [{"country": "英国", "platform": "Google 每日热搜", "rank": 1, "title": "mike love", "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html", "extra": "热搜量: 500+", "summary": "关联焦点报道: Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85"}, {"country": "英国", "platform": "Google 每日热搜", "rank": 2, "title": "regatul unit", "url": "https://www.vietnam.vn/ro/co-quan-phu-trach-luong-huu-cua-anh-bi-tan-cong-mang", "extra": "热搜量: 200+", "summary": "关联焦点报道: Agenția de pensii din Marea Britanie a fost victima unui atac cibernetic."}, {"country": "英国", "platform": "Google 每日热搜", "rank": 3, "title": "raf lakenheath", "url": "https://www.telegraph.co.uk/world-news/2026/11/28/us-defends-raf-base-against-drone-attack/", "extra": "热搜量: 10000+", "summary": "关联焦点报道: US defended RAF base against drone attack"}, {"country": "英国", "platform": "Google 每日热搜", "rank": 4, "title": "kelly osbourne", "url": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/", "extra": "热搜量: 1000+", "summary": "关联焦点报道: Kelly Osbourne Reveals Why She Called Off Engagement to Sid Wilson"}, {"country": "英国", "platform": "Google 每日热搜", "rank": 5, "title": "prince harry, duke of sussex", "url": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o", "extra": "热搜量: 2000+", "summary": "关联焦点报道: 'Harry meets King' and 'Plea to vax kids'"}], "主流权威要闻": [{"country": "英国", "platform": "主流权威要闻", "rank": 1, "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline - BBC", "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EdnVWME9LU1hIZVBqdUs5NHUtLUc2VUU4ckl2UkhnZUJVRHdVbEZSOFpLRlhGb1pXalNCcHg0MjI0OVZ5c2sySWZSc2tXUDNBUElTSU9yYXk2QjFSRlE?oc=5", "extra": "媒体: BBC | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: BBC）"}, {"country": "英国", "platform": "主流权威要闻", "rank": 2, "title": "Man arrested on suspicion of murdering 16-year-old girl in east London - Sky News", "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSUgtQl84azRCMXRJSzJfUFFUZTdJX3dHYlNIQTAxQngtb0ZOMnZJNlhESXRKSFJ6R0tuUU9aLTE0ajUzOXBFSG54ZV9ERG50QVk3NTNiT0wwWklZWGNKdG8zVmkyQnRXOGlHLUtpaW0yRVJYUFVxR3I3c2JOMVh4UkE4c0JxdkdiSThJWnhMRW9GN3B6VmJCYWwzMVFkd3BGYm1iMlVDckdsQQ?oc=5", "extra": "媒体: Sky News | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: Sky News）"}, {"country": "英国", "platform": "主流权威要闻", "rank": 3, "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid - Financial Times", "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEhVT2pqMXhrdWRoRVppX2xYa0pPdVRLLWxvaFZ1WWtqeVpkWHQ4ckxGdjB0aEg4RjZnQXktUG9hOW1Malg2VjQyUzVYeFhKeTk3VmRWQnVyVkhHUzlUZjZVUmE1ZjhzdnBwSUlydTF5NUptT3FyamNlZmVRNlMtd3N0S3k?oc=5", "extra": "媒体: Financial Times | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: Financial Times）"}, {"country": "英国", "platform": "主流权威要闻", "rank": 4, "title": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff - Al Jazeera", "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdW1RQnZRUXJic0tMdzhnSUhnRE43YWk3SWhDRkQ4OXdWd1IwcHN6eGNELXNnUGtSaXdjclBCV3pEYThHTVNNcFMxTVFOMlpCb3dOVXp1ZVlGOE9nNGZoV3ZQcVgyeU1hZjgxVEJzSE1Hd3lJMGJzMElwejd5NzZuclptaU5SbE95cmY0Q3BsbngyWjFCNFEwcEF2MUR4dG51cFZDQ2VUZFE1YW0tVEhIN0RCbkTSAboBQVVfeXFMT1RFX1hHdGdmWThISG94RHcxSFJnaWJjcjdYcEtVbDVYVVJpV1VOOFZKd3Q0NUVTNTJ6anpuV0JIanMyV0puR2lrUlVfbVNQTFFRLXVBQ0VWQk1BR2x6aTFTTmFsZE9VTHowdm5INGNEMjhuZElIa29hcVZUMFBlZ09JOTdVNFdyMkhnaEVnbWhmV1JrQ2VSdi1XOGFSTGluSmFuNE9Ycm96SE5WT1pta2tfY1A1QmZPS3JB?oc=5", "extra": "媒体: Al Jazeera | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: Al Jazeera）"}, {"country": "英国", "platform": "主流权威要闻", "rank": 5, "title": "Netflix viewers to pay licence fee even if they don’t watch BBC - The Times", "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOHFhRUpvUWdGNjU0YWJpakNPclJBci1peGpGOU03c3l5eXJKdkpJTzV1QjdFY3djcHYtZGpSN3QwcnBsQzhJSGR3SlROVVdvaDR4aHNNZ1pOaUV1UE5RV0dRU25vS2tseGJUNkZqd18xems3R0Y0Q2NKRkwwYm4tYjhNdGJXYVNmX19EcG53R2c?oc=5", "extra": "媒体: The Times | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: The Times）"}]}, "日本": {"主流权威要闻": [{"country": "日本", "platform": "主流权威要闻", "rank": 1, "title": "「統一」は止められないと中国政府、台湾選挙の結果受け - Yahoo!ニュース", "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qb2ZNdGFZYkhIOVlGT1RzTm9ld2FCUnJ4Z1VIMk8zdENFalZDWnhFaGR2RDZJX2NlX2NVa05HZXpoUXcwbGNRdmduOEtfcWwx?oc=5", "extra": "媒体: Yahoo!ニュース | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: Yahoo!ニュース）"}, {"country": "日本", "platform": "主流权威要闻", "rank": 2, "title": "イラン、米軍への報復作戦に「スターリンク」利用か…市民の端末を押収し軍事転用した可能性 - 読売新聞", "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWQnNDd0pKekV3dVhRVVFIRDh2bGJuZndkdVlrTy1GZS01Z2NhN1JnY3NLaHVwaXdrMXhQOWN0WVVkQ3BXX2hKY21OeVJRTi1jOTczdEtDbFNJeXBiRXN1U25B?oc=5", "extra": "媒体: 読売新聞 | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: 読売新聞）"}, {"country": "日本", "platform": "主流权威要闻", "rank": 3, "title": "イスラエル・ネタニヤフ首相 野党党首に連立政権を提案 “首相交代制”案も - TBS NEWS DIG", "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rRXVhMG90Tk9Fb3BSQzR5RENWOUItdndCVFJIajh4UzYxM2tjUTRPTGpaWlBNSUlJTU9tVnFsMXJVY0U3YlJEOXVsNVNTVmJXTDJkNFFtdw?oc=5", "extra": "媒体: TBS NEWS DIG | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: TBS NEWS DIG）"}, {"country": "日本", "platform": "主流权威要闻", "rank": 4, "title": "宮城で発見の2遺体、一部が白骨化 女子高校生誘拐容疑で男逮捕 若い女性の出入りも目撃 - Yahoo!ニュース", "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ya3IzN2pPOUpPTFRPUVhzV2dnQVQwMDhLU0xhYlBXSzdjSGtOTEVNLXRiVmNrZkVKaGtxdS10MUZfYkdJX1NRUlVULUpNSkRrZE9PVG9jV05nd0JvcFIxSHVTd0Zadmc5MlNEZzljSHNxcmRNeE9xRTEyMEgzNHc?oc=5", "extra": "媒体: Yahoo!ニュース | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: Yahoo!ニュース）"}, {"country": "日本", "platform": "主流权威要闻", "rank": 5, "title": "防衛費50兆円台なら保守層「高市離反」も、関文科相「問責否決」とブーメラン 岩田明子 - 産経ニュース", "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVBZQklfTTdZVVRfakUxRVQwOWt0X1dDMUFmMGgzcFdEQzhuMFd1ZzFwOWZoT2JhUEdvMk1uRU10bFoyTGdobENQcWc0ekdzUkRtY3Y3NTNxcEk4dzRtdGtNRXlDd0pzdnFfMWJET2h1QThXY1VIRkxicUo2TXQtSUhiRE1Cbmh4UDdxV2ctWmcwUUgxdXhSaEtIXzA?oc=5", "extra": "媒体: 産経ニュース | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: 産経ニュース）"}], "X (Twitter) 趋势": [{"country": "日本", "platform": "X (Twitter) 趋势", "rank": 1, "title": "ジャパンカップ", "url": "https://x.com/search?q=%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%AB%E3%83%83%E3%83%97", "extra": "推文讨论量: 111K", "summary": "X (Twitter) 日本 地区实时热门话题榜第 1 位"}, {"country": "日本", "platform": "X (Twitter) 趋势", "rank": 2, "title": "レジューノワール", "url": "https://x.com/search?q=%E3%83%AC%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%8E%E3%83%AF%E3%83%BC%E3%83%AB", "extra": "推文讨论量: 11K", "summary": "X (Twitter) 日本 地区实时热门话题榜第 2 位"}, {"country": "日本", "platform": "X (Twitter) 趋势", "rank": 3, "title": "#星の海パフポスト", "url": "https://x.com/search?q=%23%E6%98%9F%E3%81%AE%E6%B5%B7%E3%83%91%E3%83%95%E3%83%9D%E3%82%B9%E3%83%88", "extra": "实时热门话题", "summary": "X (Twitter) 日本 地区实时热门话题榜第 3 位"}, {"country": "日本", "platform": "X (Twitter) 趋势", "rank": 4, "title": "パフメール", "url": "https://x.com/search?q=%E3%83%91%E3%83%95%E3%83%A1%E3%83%BC%E3%83%AB", "extra": "实时热门话题", "summary": "X (Twitter) 日本 地区实时热门话题榜第 4 位"}, {"country": "日本", "platform": "X (Twitter) 趋势", "rank": 5, "title": "🌱12", "url": "https://x.com/search?q=%F0%9F%8C%B112", "extra": "推文讨论量: 13K", "summary": "X (Twitter) 日本 地区实时热门话题榜第 5 位"}], "Yahoo! JAPAN 热点要闻": [{"country": "日本", "platform": "Yahoo! JAPAN 热点要闻", "rank": 1, "title": "中国 台湾選挙の結果受けて声明", "url": "https://news.yahoo.co.jp/pickup/6604392?source=rss", "extra": "发布时间: Sun, 29 Nov 2026 03:25:56 GMT", "summary": "雅虎日本国民级每日焦点关注议题第 1 位"}, {"country": "日本", "platform": "Yahoo! JAPAN 热点要闻", "rank": 2, "title": "宮城の山中に2遺体 別々に死亡か", "url": "https://news.yahoo.co.jp/pickup/6604399?source=rss", "extra": "发布时间: Sun, 29 Nov 2026 04:34:18 GMT", "summary": "雅虎日本国民级每日焦点关注议题第 2 位"}, {"country": "日本", "platform": "Yahoo! JAPAN 热点要闻", "rank": 3, "title": "挙式1カ月前の夫殺され 妻の怒り", "url": "https://news.yahoo.co.jp/pickup/6604387?source=rss", "extra": "发布时间: Sun, 29 Nov 2026 02:44:08 GMT", "summary": "雅虎日本国民级每日焦点关注议题第 3 位"}, {"country": "日本", "platform": "Yahoo! JAPAN 热点要闻", "rank": 4, "title": "TOTO 半導体ビジネスで急成長", "url": "https://news.yahoo.co.jp/pickup/6604401?source=rss", "extra": "发布时间: Sun, 29 Nov 2026 04:59:58 GMT", "summary": "雅虎日本国民级每日焦点关注议题第 4 位"}, {"country": "日本", "platform": "Yahoo! JAPAN 热点要闻", "rank": 5, "title": "中国のぽっちゃりヒョウ 減量中止", "url": "https://news.yahoo.co.jp/pickup/6604390?source=rss", "extra": "发布时间: Sun, 29 Nov 2026 03:13:14 GMT", "summary": "雅虎日本国民级每日焦点关注议题第 5 位"}]}, "德国": {"X (Twitter) 趋势": [{"country": "德国", "platform": "X (Twitter) 趋势", "rank": 1, "title": "#GMMTVStarlympics2026", "url": "https://x.com/search?q=%23GMMTVStarlympics2026", "extra": "推文讨论量: 14M", "summary": "X (Twitter) 德国 地区实时热门话题榜第 1 位"}, {"country": "德国", "platform": "X (Twitter) 趋势", "rank": 2, "title": "#SurvivorSeries", "url": "https://x.com/search?q=%23SurvivorSeries", "extra": "推文讨论量: 133K", "summary": "X (Twitter) 德国 地区实时热门话题榜第 2 位"}, {"country": "德国", "platform": "X (Twitter) 趋势", "rank": 3, "title": "#HSVFCB", "url": "https://x.com/search?q=%23HSVFCB", "extra": "实时热门话题", "summary": "X (Twitter) 德国 地区实时热门话题榜第 3 位"}, {"country": "德国", "platform": "X (Twitter) 趋势", "rank": 4, "title": "#SCPS04", "url": "https://x.com/search?q=%23SCPS04", "extra": "实时热门话题", "summary": "X (Twitter) 德国 地区实时热门话题榜第 4 位"}, {"country": "德国", "platform": "X (Twitter) 趋势", "rank": 5, "title": "#MostRequestedLive", "url": "https://x.com/search?q=%23MostRequestedLive", "extra": "实时热门话题", "summary": "X (Twitter) 德国 地区实时热门话题榜第 5 位"}], "Google 每日热搜": [{"country": "德国", "platform": "Google 每日热搜", "rank": 1, "title": "gleis", "url": "https://www.ndr.de/nachrichten/hamburg/blinde-frau-wird-von-u-bahn-erfasst,kurzehh-5014.html", "extra": "热搜量: 500+", "summary": "关联焦点报道: Blinde Frau fällt in Hamburg vor U-Bahn: Feuerwehr rettet sie nach 20 Minuten"}, {"country": "德国", "platform": "Google 每日热搜", "rank": 2, "title": "mike love", "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/", "extra": "热搜量: 500+", "summary": "关联焦点报道: Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85"}, {"country": "德国", "platform": "Google 每日热搜", "rank": 3, "title": "österreich", "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-11/schneefall-oesterreich-verkehr-unfaelle-oeamtc", "extra": "热搜量: 200+", "summary": "关联焦点报道: Wintereinbruch: Schneefälle sorgen in Bayern und Österreich für Verkehrsprobleme"}, {"country": "德国", "platform": "Google 每日热搜", "rank": 4, "title": "wuppertal", "url": "https://www1.wdr.de/nrw/bergisches-land/wuppertal/obdachloser-kaelte-tot-erfroren-100.html", "extra": "热搜量: 100+", "summary": "关联焦点报道: Kältetoter in Wuppertal: Schon wieder stirbt ein obdachloser Mensch an Unterkühlung"}, {"country": "德国", "platform": "Google 每日热搜", "rank": 5, "title": "nico hülkenberg", "url": "https://www.sport.de/news/ne17486021/huelkenberg-profitiert-strafe-fuer-formel-1-pilot-verkuendet---redebedarf-bei-weltmeister-antonelli/", "extra": "热搜量: 200+", "summary": "关联焦点报道: Hülkenberg profitiert: Strafe für Formel-1-Pilot verkündet"}], "主流权威要闻": [{"country": "德国", "platform": "主流权威要闻", "rank": 1, "title": "AfD und Grüne kritisieren BSW für Parteitagsbeschluss - tagesschau.de", "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PNWJKdmlZSHAxaV9FSURadEg5cUNPME1hNHdrS2t0S01lNFp5WGZ4NWI2clFOMGxnNDFwUHAxWVV0Yy1KLU15UkktbnV1ME9FanI0eEJpT1AyMWZndnZ2aDFPbmVrRmVibkx2aFhSdk0?oc=5", "extra": "媒体: tagesschau.de | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: tagesschau.de）"}, {"country": "德国", "platform": "主流权威要闻", "rank": 2, "title": "Israel: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an - DIE ZEIT", "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEJFSmRxZ0Y3VjdvVGZmU2lBOUN6TUQwRnYxazMtQWVncGFxQUNpbmlWYUd3U0ZGdFg4UEtPMkZJekxuX3BrSzg0VXhwdXFGckxvUDltc0xsYnctVUUxd2x6TTE1VkxjT0E1RWxoRXdfMGFtTGdjZ2NKZHRXOThza2Q3X2ZFQVBMOHl0RmpSWE92aEdOT1NqRUFxVWwxRERMOUdsYjhLWkY?oc=5", "extra": "媒体: DIE ZEIT | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: DIE ZEIT）"}, {"country": "德国", "platform": "主流权威要闻", "rank": 3, "title": "Hegseth-Bericht: Musk angeblich wütend – Iran nutzte Starlink gegen US-Truppen - WELT", "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ0JIQllaMGo2a1hka0xTbDN2b3RwbVYwaXFjU3BaTkdab0JqV1FqdXE5RkhTRklUb01QdDljMVJvaDJEODZ6QzhDNm8tM0tTdDYtUU9uNDNoYWZDZnUwbjFXVjFvcGVKNGRUUVFlSTZFOTRiTUhDVFBSZUxKcHhrRXIydW16YllRWGM2clJlZTZ4bVNYejlvNkpkM3c3VGVMdEptVmdnOEQydm9OSlc0U2ZtenZrMkswWklYYWtnajBmS0dqUDNZNTFuNGpJNkE0UDRXQmtSelpFbVB4Y1RTS0lvQQ?oc=5", "extra": "媒体: WELT | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: WELT）"}, {"country": "德国", "platform": "主流权威要闻", "rank": 4, "title": "Rente: Arbeitsminister Schweitzer verärgert Union mit eigenem Rentenplan - die Stimmen - Spiegel", "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWHkzSTk5N2J0OFc4RmdJS3NpdmhuVFhRXzlrQVF0TDJjLTdvSmtyT0tYalN3Z1RsT25SckNENzM2LU9JeDlURWRvRjJYazBodG1GWnhVNndxWFFzQ00za0NaM1ZFempzOXIwR18tLTlvY3pVSFp1UjJxckplcE5XWVg2NWFUX1NoUUdzWWk5RndDNkpycGFBYjcyT1ItMlZsWWpqRUdYMVNteEJhRHBTXzRYWGNIa2M3WWRnTjVHeEpzb0dST0o2UDZ2U1UtTUQ2SWNYaEo2NUI3dE93amxyQ1EtejF6VVZ4REE?oc=5", "extra": "媒体: Spiegel | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: Spiegel）"}, {"country": "德国", "platform": "主流权威要闻", "rank": 5, "title": "Neue Zensurregeln in der Ukraine: Was Medien ab sofort verschweigen müssen - T-Online", "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOE9ZS0d0dU1JSHVaNFdQN1pfc0V4TmZILW5sM04wRzU5aEVIUEk4eVR2aGQtYXlzZ29DdXRoemFZRm9iYTJCUlhvVkFrd1N2Qlp3YmpPODdRM1FweHFnaVRiSzlabHJmZHpYaTM5VzJVZUtuZXg3TFpGN1pROVpsMHJDQUxSdGV0NUxQZnZudmljV0d5ZG9fVnhIYVliTk0tcFo4YnZ3MHNWTFNsUVRIalZNQ0xzY3dMcGY3cjdCcnlBZw?oc=5", "extra": "媒体: T-Online | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: T-Online）"}]}, "全球": {"Reddit (r/worldnews)": [], "主流权威要闻": [{"country": "全球", "platform": "主流权威要闻", "rank": 1, "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government - The Washington Post", "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2hwbjZiSXVVR0lVbHVoQV9wODREYlE5eFRhN0czMV9QSFMwMkh3UjZ2ZnhpLXFNMXZNcm9HTFQwX3F4RU40czF4dFBtdFVweG9faHJqeXdwcnNsUS1fTmJTbTJCOWFoVmRZck9hbHpCQzJReGYyNFozRFlJem95YmdWYkl2bVhrYWtjSUJPSW1lNjVTNmNSTlVfUGpLUjlIa3p5eVhSN3dwSF94b0xFRWxuVlpRcVZQOFg1MQ?oc=5", "extra": "媒体: The Washington Post | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: The Washington Post）"}, {"country": "全球", "platform": "主流权威要闻", "rank": 2, "title": "Afghanistan school blast kills 7 students, injures up to 99 - Reuters", "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5", "extra": "媒体: Reuters | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: Reuters）"}, {"country": "全球", "platform": "主流权威要闻", "rank": 3, "title": "Cyberattack hits U.K. work and pensions department, some systems still offline - CBS News", "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNE1MNkM4bTktYjJzLVhpcEpzdGV2M29Sb2p3TWE2NW96aFV2ZTJKcjVRRm0xX09qejFLM2tUQnJkSnhPd3JBYlpSTTNvTUZ4TWF1YTB6MFZVSktfRkI4eWpOaUhLYVhHbXhVbHBmcFEtamJOVW9RX1pMVVkzSkl0Y2NuNTU?oc=5", "extra": "媒体: CBS News | Sat, 28 Nov 2026", "summary": "各大权威媒体报道精选（来源: CBS News）"}, {"country": "全球", "platform": "主流权威要闻", "rank": 4, "title": "US forces reportedly repel suspected Iranian drone incursion at British air base - Fox News", "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUU3N2pUTWxwUElIREVpeFB1X0ZBSGVTYXRHU0lZcEhBeXJ6cG1WbDBDMVN4ZHNVZEY1cmJXUXc5cUJidzZXVWFmbVpVZVJMQTFPUXhvRVZEd2pTRTVrYmZsT0xZczBzSlBCaHBaVGFZMDB1OE5xRk9sQUdiUzBtVzJON2lZdkpGLW5Za01td3pzM21SbGtrNEo0dnnSAaIBQVVfeXFMTnh3QlJtRUpCUlpoaXIwbW9RR29UZGFsQS1yU0FVazNLejRwal95eThiWTFuZTZQLWhHT2ZIX2VjZElybWp3Vl96cmZaOUx3V1Q3VEJiTFBZQnVDd0ZWeWZZTzROc2dpX3FGdFp4b2hteE9RLURCeUNFMmZDY3F4dFpzcERHYVJHeEhSOGlaMHJaOUV4Q2lMU0p2QjBEbTVtc0FB?oc=5", "extra": "媒体: Fox News | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: Fox News）"}, {"country": "全球", "platform": "主流权威要闻", "rank": 5, "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty - BBC", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UWVBDekVCcklUYnRWM2Z0a2ZBV0EwUGNpOFRqUHFjUjA0ZzRfVU9LLWZYak54Um5NQ283NXFVa2Q1QlEycWZ3QzJOSHdPMDFMaFBPSEZHd0Fsd2M?oc=5", "extra": "媒体: BBC | Sun, 29 Nov 2026", "summary": "各大权威媒体报道精选（来源: BBC）"}]}, "全球科技": {"Hacker News (科技与商业)": [{"country": "全球科技", "platform": "Hacker News (科技与商业)", "rank": 1, "title": "Attention Kmart shoppers – music played over the store PA", "url": "https://www.attentionshoppers.net/", "extra": "点赞: 135 | 评论: 35 | 发帖人: ChrisArchitect", "summary": "Hacker News 讨论链接: https://news.ycombinator.com/item?id=50684400"}, {"country": "全球科技", "platform": "Hacker News (科技与商业)", "rank": 2, "title": "Optimizing Rustc's next trait solver", "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver", "extra": "点赞: 62 | 评论: 0 | 发帖人: g0xA52A2A", "summary": "Hacker News 讨论链接: https://news.ycombinator.com/item?id=50641990"}, {"country": "全球科技", "platform": "Hacker News (科技与商业)", "rank": 3, "title": "PocketBase has moved off GitHub", "url": "https://github.com/pocketbase/pocketbase/issues/7872", "extra": "点赞: 263 | 评论: 112 | 发帖人: p2detar", "summary": "Hacker News 讨论链接: https://news.ycombinator.com/item?id=50682659"}, {"country": "全球科技", "platform": "Hacker News (科技与商业)", "rank": 4, "title": "Show HN: I made a tiny live replica of SFO", "url": "https://tinysfo.com/", "extra": "点赞: 385 | 评论: 117 | 发帖人: eiiot", "summary": "Hacker News 讨论链接: https://news.ycombinator.com/item?id=50681616"}, {"country": "全球科技", "platform": "Hacker News (科技与商业)", "rank": 5, "title": "The importance of understanding what the fuck is going on", "url": "https://blog.jsbarretto.com/post/understanding", "extra": "点赞: 255 | 评论: 152 | 发帖人: notfried", "summary": "Hacker News 讨论链接: https://news.ycombinator.com/item?id=50682381"}]}};
+    let currentFilter = 'all';
+    let searchQuery = '';
+
+    const countryIcons = {
+      '中国': '🇨🇳',
+      '俄罗斯': '🇷🇺',
+      '美国': '🇺🇸',
+      '英国': '🇬🇧',
+      '日本': '🇯🇵',
+      '德国': '🇩🇪',
+      '法国': '🇫🇷',
+      '全球科技': '🌐',
+      '全球': '🌍'
+    };
+
+    function initFilters() {
+      const filterTabs = document.getElementById('filterTabs');
+      const countries = Object.keys(rawData);
+      countries.forEach(c => {
+        const btn = document.createElement('button');
+        btn.className = 'tab-btn';
+        btn.dataset.filter = c;
+        btn.textContent = (countryIcons[c] || '🌐') + ' ' + c;
+        btn.onclick = () => {
+          document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentFilter = c;
+          render();
+        };
+        filterTabs.appendChild(btn);
+      });
+
+      document.querySelector('[data-filter="all"]').onclick = function() {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        currentFilter = 'all';
+        render();
+      };
+
+      document.getElementById('searchInput').addEventListener('input', (e) => {
+        searchQuery = e.target.value.toLowerCase().trim();
+        render();
+      });
+    }
+
+    function render() {
+      const container = document.getElementById('newsContainer');
+      container.innerHTML = '';
+
+      const countries = Object.keys(rawData).filter(c => currentFilter === 'all' || currentFilter === c);
+
+      countries.forEach(country => {
+        const platforms = rawData[country];
+        let countryHasMatch = false;
+
+        const countrySection = document.createElement('section');
+        countrySection.className = 'country-section';
+
+        const title = document.createElement('h2');
+        title.className = 'country-title';
+        title.innerHTML = `<span>${countryIcons[country] || '🌐'}</span> <span>${country} 热门社交媒体</span>`;
+
+        const grid = document.createElement('div');
+        grid.className = 'platforms-grid';
+
+        Object.keys(platforms).forEach(platform => {
+          const items = platforms[platform];
+          const matchedItems = items.filter(it => {
+            if (!searchQuery) return true;
+            return it.title.toLowerCase().includes(searchQuery) ||
+                   (it.extra && it.extra.toLowerCase().includes(searchQuery)) ||
+                   (it.summary && it.summary.toLowerCase().includes(searchQuery)) ||
+                   platform.toLowerCase().includes(searchQuery) ||
+                   country.toLowerCase().includes(searchQuery);
+          });
+
+          if (matchedItems.length > 0) {
+            countryHasMatch = true;
+            const card = document.createElement('div');
+            card.className = 'platform-card';
+
+            const header = document.createElement('div');
+            header.className = 'platform-header';
+            header.innerHTML = `<span>${platform}</span> <small style="color: var(--text-muted); font-size: 0.8rem;">Top ${matchedItems.length}</small>`;
+            card.appendChild(header);
+
+            const ul = document.createElement('ul');
+            ul.className = 'news-list';
+
+            matchedItems.forEach(it => {
+              const li = document.createElement('li');
+              li.className = 'news-item';
+              const rankClass = it.rank <= 3 ? `rank-${it.rank}` : '';
+
+              li.innerHTML = `
+                <div class="rank-badge ${rankClass}">${it.rank}</div>
+                <div class="news-content">
+                  <a href="${it.url}" target="_blank" rel="noopener noreferrer" class="news-title">${it.title}</a>
+                  ${it.extra ? `<div class="news-extra">${it.extra}</div>` : ''}
+                  ${it.summary ? `<div class="news-summary">${it.summary}</div>` : ''}
+                </div>
+              `;
+              ul.appendChild(li);
+            });
+
+            card.appendChild(ul);
+            grid.appendChild(card);
+          }
+        });
+
+        if (countryHasMatch) {
+          countrySection.appendChild(title);
+          countrySection.appendChild(grid);
+          container.appendChild(countrySection);
+        }
+      });
+
+      if (container.children.length === 0) {
+        container.innerHTML = `<div style="text-align:center; padding: 4rem; color: var(--text-muted);">未找到符合条件的搜索结果。</div>`;
+      }
+    }
+
+    initFilters();
+    render();
+  </script>
+</body>
+</html>
