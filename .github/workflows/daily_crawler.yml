@@ -1,11 +1,11 @@
 name: Daily Global Social News Crawler
 
 on:
-  schedule:
-    # 每天 UTC 00:00 执行（对应北京时间早报 08:00）
-    - cron: '0 0 * * *'
-    # 每天 UTC 12:00 执行（对应北京时间晚报 20:00）
-    - cron: '0 12 * * *'
+  # schedule:
+  #   # 每天 UTC 00:00 执行（对应北京时间早报 08:00）
+  #   - cron: '0 0 * * *'
+  #   # 每天 UTC 12:00 执行（对应北京时间晚报 20:00）
+  #   - cron: '0 12 * * *'
   workflow_dispatch: # 支持在 GitHub 网页一键手动触发运行测试
 
 jobs:
