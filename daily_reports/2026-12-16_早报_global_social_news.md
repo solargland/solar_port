@@ -1,6 +1,6 @@
 # 🌍 全球主流社交媒体【早报】聚焦 Top 5 (2026-12-16)
 
-> 📅 **采集时间**: `2026-12-16 05:25:03` (早报)  
+> 📅 **采集时间**: `2026-12-16 11:04:36` (早报)  
 > 📊 **数据规模**: 覆盖 `8` 个国家/区域，共归集 `95` 条最新前沿舆论动态。  
 > 💡 **注**: 点击各条目可直接跳转至原平台查看详细推文、讨论或新闻源。
 
@@ -22,37 +22,37 @@
 
 ### 📺 哔哩哔哩热搜 Top 5
 
-**1.** [习近平同特朗普举行会晤](https://search.bilibili.com/all?keyword=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4) `[B站热门话题]`
+**1.** [复联5能让漫威重回巅峰吗](https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E8%83%BD%E8%AE%A9%E6%BC%AB%E5%A8%81%E9%87%8D%E5%9B%9E%E5%B7%85%E5%B3%B0%E5%90%97) `[B站热门话题]`
    > *Bilibili 搜索实时热门热词榜第 1 位*
 
-**2.** [莱文特的数学成果能超过OpenAI吗](https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97) `[B站热门话题]`
+**2.** [甲亢哥中国行最后一站](https://search.bilibili.com/all?keyword=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%AD%E5%9B%BD%E8%A1%8C%E6%9C%80%E5%90%8E%E4%B8%80%E7%AB%99) `[B站热门话题]`
    > *Bilibili 搜索实时热门热词榜第 2 位*
 
-**3.** [浙大博士生称解决JEPA可信吗](https://search.bilibili.com/all?keyword=%E6%B5%99%E5%A4%A7%E5%8D%9A%E5%A3%AB%E7%94%9F%E7%A7%B0%E8%A7%A3%E5%86%B3JEPA%E5%8F%AF%E4%BF%A1%E5%90%97) `[B站热门话题]`
+**3.** [如果雷神可以给全世界充电](https://search.bilibili.com/all?keyword=%E5%A6%82%E6%9E%9C%E9%9B%B7%E7%A5%9E%E5%8F%AF%E4%BB%A5%E7%BB%99%E5%85%A8%E4%B8%96%E7%95%8C%E5%85%85%E7%94%B5) `[B站热门话题]`
    > *Bilibili 搜索实时热门热词榜第 3 位*
 
-**4.** [molodoy返乡被网红赠车](https://search.bilibili.com/all?keyword=molodoy%E8%BF%94%E4%B9%A1%E8%A2%AB%E7%BD%91%E7%BA%A2%E8%B5%A0%E8%BD%A6) `[B站热门话题]`
+**4.** [莫兰特为何与约基奇起冲突](https://search.bilibili.com/all?keyword=%E8%8E%AB%E5%85%B0%E7%89%B9%E4%B8%BA%E4%BD%95%E4%B8%8E%E7%BA%A6%E5%9F%BA%E5%A5%87%E8%B5%B7%E5%86%B2%E7%AA%81) `[B站热门话题]`
    > *Bilibili 搜索实时热门热词榜第 4 位*
 
-**5.** [张家齐把鲁豫聊哭了](https://search.bilibili.com/all?keyword=%E5%BC%A0%E5%AE%B6%E9%BD%90%E6%8A%8A%E9%B2%81%E8%B1%AB%E8%81%8A%E5%93%AD%E4%BA%86) `[B站热门话题]`
+**5.** [年度梗藏品你集齐了吗](https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%A6%E6%A2%97%E8%97%8F%E5%93%81%E4%BD%A0%E9%9B%86%E9%BD%90%E4%BA%86%E5%90%97) `[B站热门话题]`
    > *Bilibili 搜索实时热门热词榜第 5 位*
 
 ### 🔥 微博热搜 Top 5
 
-**1.** [美方不支持台湾地区领导人的想法举动](https://s.weibo.com/weibo?q=%E7%BE%8E%E6%96%B9%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E6%83%B3%E6%B3%95%E4%B8%BE%E5%8A%A8) `[热度: 1097609 | 新]`
-   > *美方不支持台湾地区领导人的想法举动*
+**1.** [特朗普突然结束发言说我要走了](https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%AA%81%E7%84%B6%E7%BB%93%E6%9D%9F%E5%8F%91%E8%A8%80%E8%AF%B4%E6%88%91%E8%A6%81%E8%B5%B0%E4%BA%86) `[热度: 1124756]`
+   > *特朗普突然结束发言说我要走了*
 
-**2.** [中美元首达成重要共识](https://s.weibo.com/weibo?q=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BE%BE%E6%88%90%E9%87%8D%E8%A6%81%E5%85%B1%E8%AF%86) `[热度: 789485 | 新]`
-   > *中美元首达成重要共识*
+**2.** [中美元首晚宴现场](https://s.weibo.com/weibo?q=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E7%8E%B0%E5%9C%BA) `[热度: 792534]`
+   > *中美元首晚宴现场*
 
-**3.** [2026大国重器名场面](https://s.weibo.com/weibo?q=2026%E5%A4%A7%E5%9B%BD%E9%87%8D%E5%99%A8%E5%90%8D%E5%9C%BA%E9%9D%A2) `[热度: 784134]`
-   > *2026大国重器名场面*
+**3.** [G20迈阿密峰会多拉尔宣言](https://s.weibo.com/weibo?q=G20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E5%A4%9A%E6%8B%89%E5%B0%94%E5%AE%A3%E8%A8%80) `[热度: 659145]`
+   > *G20迈阿密峰会多拉尔宣言*
 
-**4.** [美国家犬代孕生下灭绝1万多年恐狼](https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AE%B6%E7%8A%AC%E4%BB%A3%E5%AD%95%E7%94%9F%E4%B8%8B%E7%81%AD%E7%BB%9D1%E4%B8%87%E5%A4%9A%E5%B9%B4%E6%81%90%E7%8B%BC) `[热度: 776079 | 新]`
-   > *美国家犬代孕生下灭绝1万多年恐狼*
+**4.** [10字辞职信女教师现状](https://s.weibo.com/weibo?q=10%E5%AD%97%E8%BE%9E%E8%81%8C%E4%BF%A1%E5%A5%B3%E6%95%99%E5%B8%88%E7%8E%B0%E7%8A%B6) `[热度: 651727]`
+   > *10字辞职信女教师现状*
 
-**5.** [AG官宣春季赛大名单](https://s.weibo.com/weibo?q=AG%E5%AE%98%E5%AE%A3%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%A4%A7%E5%90%8D%E5%8D%95) `[热度: 766955 | 新]`
-   > *AG官宣春季赛大名单*
+**5.** [苏翊鸣夸全红婵滑雪有天赋](https://s.weibo.com/weibo?q=%E8%8B%8F%E7%BF%8A%E9%B8%A3%E5%A4%B8%E5%85%A8%E7%BA%A2%E5%A9%B5%E6%BB%91%E9%9B%AA%E6%9C%89%E5%A4%A9%E8%B5%8B) `[热度: 638963]`
+   > *苏翊鸣夸全红婵滑雪有天赋*
 
 ---
 
@@ -60,53 +60,53 @@
 
 ### 🇷🇺 俄新社 (RIA Novosti) Top 5
 
-**1.** [Самолет, на котором могут быть Уиткофф и Кушнер, приземлился в Париже](https://ria.ru/20261216/samolet-2138701065.html) `[发布时间: Wed, 16 Dec 2026]`
+**1.** [СМИ: Макрон рискует не запомниться достижениями на общеевропейском уровне](https://ria.ru/20261216/makron-2138818412.html) `[发布时间: Wed, 16 Dec 2026]`
    > *俄罗斯国家通讯社（俄新社）实时焦点*
 
-**2.** [МАГАТЭ проинформировали об атаке ВСУ на автоколонну с топливом для ЗАЭС](https://ria.ru/20261216/magate-2138700680.html) `[发布时间: Wed, 16 Dec 2026]`
+**2.** [Экс-продюсер Олега Газманова извинился перед артистом](https://ria.ru/20261216/gazmanov-2138817847.html) `[发布时间: Wed, 16 Dec 2026]`
    > *俄罗斯国家通讯社（俄新社）实时焦点*
 
-**3.** [В Крыму объявили ракетную опасность](https://ria.ru/20261216/krym-2138700527.html) `[发布时间: Wed, 16 Dec 2026]`
+**3.** [Пушков назвал русофобию инструментом западной пропаганды](https://ria.ru/20261216/rusofobija-2138817692.html) `[发布时间: Wed, 16 Dec 2026]`
    > *俄罗斯国家通讯社（俄新社）实时焦点*
 
-**4.** [Житель Константиновки рассказал, как его пытала СБУ из-за русской музыки](https://ria.ru/20261216/konstantinovka-2138700291.html) `[发布时间: Wed, 16 Dec 2026]`
+**4.** [Путин разрешил регионам присоединяться к эксперименту с гостевыми домами](https://ria.ru/20261216/putin-2138817466.html) `[发布时间: Wed, 16 Dec 2026]`
    > *俄罗斯国家通讯社（俄新社）实时焦点*
 
-**5.** [ВС России поразили объекты ВПК и энергетики, используемые в интересах ВСУ](https://ria.ru/20261216/svo-2138699797.html) `[发布时间: Wed, 16 Dec 2026]`
+**5.** [Путин подписал закон о повышении предельного возраста службы для женщин](https://ria.ru/20261216/putin-2138816700.html) `[发布时间: Wed, 16 Dec 2026]`
    > *俄罗斯国家通讯社（俄新社）实时焦点*
 
 ### 📡 塔斯社 (TASS) Top 5
 
-**1.** [Во Владимирской области плотину на реке Киржач вернули в собственность РФ](https://tass.ru/ekonomika/28422065) `[塔斯社国家通讯社]`
-   > *Частный владелец не следил за состоянием сооружения*
+**1.** [Путин подписал закон о пенсионных надбавках для семей работников прокуратуры](https://tass.ru/obschestvo/28423483) `[塔斯社国家通讯社]`
+   > *Принятые изменения смягчили условия получения выплат*
 
-**2.** [ТАСС: летящий из США самолет Уиткоффа и Кушнера приземлился в Ле-Бурже](https://tass.ru/mezhdunarodnaya-panorama/28422075) `[塔斯社国家通讯社]`
-   > *俄罗斯塔斯社焦点要闻报道*
+**2.** [ТАСС публикует кадры с эмиссарами США на месте обмена пленными РФ и Украины](https://tass.ru/mezhdunarodnaya-panorama/28423491) `[塔斯社国家通讯社]`
+   > *После прибытия Стив Уиткофф и Джаред Кушнер провели встречу с послом России в Белоруссии Борисом Грызловым*
 
-**3.** [Шайба Овечкина принесла "Вашингтону" победу над "Далласом" в матче НХЛ](https://tass.ru/sport/28422073) `[塔斯社国家通讯社]`
-   > *Встреча завершилась со счетом 3:1*
+**3.** [Мантуров пригласил катарских партнеров принять участие в форумах РФ в 2027 году](https://tass.ru/ekonomika/28423435) `[塔斯社国家通讯社]`
+   > *Речь идет в том числе о ПМЭФ и ВЭФ*
 
-**4.** [В Башкирии налоговые поступления от субъектов МСП выросли на 8,7%](https://tass.ru/ekonomika/28422037) `[塔斯社国家通讯社]`
-   > *Сумма составила около 25 млрд рублей*
+**4.** [Венгрия в январе - октябре на 6% снизила закупку трубопроводного газа РФ](https://tass.ru/ekonomika/28423377) `[塔斯社国家通讯社]`
+   > *Венгерская сторона осталась лидером по этому показателю среди стран Евросоюза*
 
-**5.** [В Омске достроили новый корпус хирургии для участников СВО](https://tass.ru/obschestvo/28422053) `[塔斯社国家通讯社]`
-   > *Здание занимает площадь около 7 тыс. кв. м, его уже подключили к инженерным сетям и соединили с отделениями больницы*
+**5.** [Мантуров считает целесообразным укреплять партнерство с Катаром в финансовой сфере](https://tass.ru/ekonomika/28423455) `[塔斯社国家通讯社]`
+   > *Это необходимо для развития платежной инфраструктуры, которая должна обеспечивать бесперебойность взаиморасчетов и сн...*
 
 ### 🔥 Lenta.ru (俄罗斯门户热榜) Top 5
 
-**1.** [Бразилия не признала итоговый документ саммита G20, а президент не явился на ужин с Трампом. В чем причина протеста?](https://lenta.ru/news/2026/12/16/long-braziliya-ne-priznala-itogovyy-dokument-sammita-g20-chto-ih-ne-ustroilo/) `[分类: Мир]`
+**1.** [Зеленский предложил провести переговоры в новом формате](https://lenta.ru/news/2026/12/16/zelenskiy-predlozhil-provesti-peregovory-v-novom-formate/) `[分类: Бывший СССР]`
    > *Lenta.ru 俄罗斯全网高关注度热点第 1 位*
 
-**2.** [На Украине догадались о причинах попыток ЕС прекратить финансирование конфликта](https://lenta.ru/news/2026/12/16/na-ukraine-dogadalis-o-prichinah-popytok-es-prekratit-finansirovanie-konflikta/) `[分类: Бывший СССР]`
+**2.** [Политик дал попить оленю и угодил в скандал](https://lenta.ru/extlink/2026/12/16/politik-dal-popit-olenyu-i-ugodil-v-skandal/) `[俄语第一大热榜门户]`
    > *Lenta.ru 俄罗斯全网高关注度热点第 2 位*
 
-**3.** [Европейские лидеры досрочно покинули прием Трампа на G20](https://lenta.ru/news/2026/12/16/evropeyskie-lidery-dosrochno-pokinuli-priem-trampa-na-g20/) `[分类: Мир]`
+**3.** [Банковские операции россиян захотели приостанавливать по одной причине](https://lenta.ru/extlink/2026/12/16/bankovskie-operatsii-rossiyan-zahoteli-priostanavlivat-po-odnoy-prichine/) `[俄语第一大热榜门户]`
    > *Lenta.ru 俄罗斯全网高关注度热点第 3 位*
 
-**4.** [Один энергоноситель в Азии подорожал до максимума](https://lenta.ru/news/2026/12/16/odin-energonositel-v-azii-podorozhal-do-maksimuma/) `[分类: Экономика]`
+**4.** [В возрасте 103 лет скончался участник Сталинградской битвы](https://lenta.ru/news/2026/12/16/v-vozraste-103-h-let-skonchalsya-uchastnik-stalingradskoy-bitvy/) `[分类: Россия]`
    > *Lenta.ru 俄罗斯全网高关注度热点第 4 位*
 
-**5.** [Россия провела операцию в Киеве](https://lenta.ru/news/2026/12/16/rossiya-provela-operatsiyu-v-kieve/) `[分类: Россия]`
+**5.** [В российском городе почернел снег](https://lenta.ru/news/2026/12/16/v-rossiyskom-gorode-pochernel-sneg/) `[分类: Среда обитания]`
    > *Lenta.ru 俄罗斯全网高关注度热点第 5 位*
 
 ---
@@ -118,17 +118,17 @@
 **1.** [Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? - Al Jazeera](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVnU4Y2J6QlgyTGtULVBOMjFZUHZHNlJkanhUeHJrNWV1YjFfeE1ReTBzVFJlZU1GVVlDZU1GT3RvWkttMmdGYk40QlBCYTdTSWg0YUFNT1E5cjNISVgwaElTTlBQNXoxZFNzbkpCU0pkX3VkS3dad0p4ZF9tbUp4SW5hTWVGYW1kTGZQZmNJZEQ1Si1KVDZ0VGx3S0had3Nzd01Fbl9R0gGrAUFVX3lxTE1mV2ZJU2g3cmxfRUtWX2prcm1TcDZXdUJaXzJnNFRJZE8tQWVXNUVVaGtDakxHczVwZDBheDJfVUNJMk54djJwU2pMRkpYRUNFMDJHbFlZMUIxdTdlX2taWkhQWE9Sa1ZHQ2RtTnlWaXpJQ0pNekRHbEZDY0VmbjhRYXVLdTg0NDR0d2RhZ1BMOUFqaFZSRnpzOGdRYkFqNGlNcnJsSHBiMFZpMA?oc=5) `[媒体: Al Jazeera | Tue, 15 Dec 2026]`
    > *各大权威媒体报道精选（来源: Al Jazeera）*
 
-**2.** [Canada, Brazil, Mexico to deepen trade ties after G20 talks - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5) `[媒体: Reuters | Wed, 16 Dec 2026]`
-   > *各大权威媒体报道精选（来源: Reuters）*
+**2.** [Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news - AP News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5) `[媒体: AP News | Tue, 15 Dec 2026]`
+   > *各大权威媒体报道精选（来源: AP News）*
 
 **3.** [Russia and Ukraine exchange more than 3,400 prisoners of war - DW.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzlzOVdrcmcyMExzNllpLWludlpvUXh5MUo3Szlkby1ncExFNmhaQUQ3VElpMFpqYk1ZY01GbnplVEVtSWJnY3QyUEhtSkhCZ3VDNjZ1ak01YW1lODMyVHFyZW1pYVhvdlJWYnpZdDkzM24zMkVYLVdpbFdiVHRRMjRUblJobEhwV1JYNW8zaw?oc=5) `[媒体: DW.com | Tue, 15 Dec 2026]`
    > *各大权威媒体报道精选（来源: DW.com）*
 
-**4.** [New Israeli foreign minister promises to crack down on settler violence - The Guardian](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnFkZVJncVg3Z3U1QzVMMl9GWlZJS1Boa0FSUUQ0dDgtRkY3cXgyUUNBU1MwVjg5YkM5c1J6NXp2Qkd3djc3YUh0bERoUU8tWlQyLVk5RWpBbG9ELVFBbm9jNWFySVVWMkJQSkNwdmh6WDJweF9yQ0tRYW9VWTRMUXdZcl9YQi1mM1lqQ3VxMUpfc2FoTWZvX3l4Q2lHWFlqOW5qX0xDLS03RDA?oc=5) `[媒体: The Guardian | Tue, 15 Dec 2026]`
-   > *各大权威媒体报道精选（来源: The Guardian）*
+**4.** [Greer says Brazil-Canada-Mexico pact will not sway US - Reuters](https://news.google.com/rss/articles/CBMimwFBVV95cUxOXzZMY3h3Mlp6bUJpaTgtNlEzdHN4OVJoWXpxeTZzT1pLSWNiNm9GVDBsLXZFQjA2c3h4aTVpOHRpQ0dZNDFnTkhPeE1CQVZyRVFzVGtSeUpNN2pMaHRPTEpKMVhDdk1IUWkyVk9zTmk3V2pMRDBZVTQtMWE3cVpEM3BfdExoOFVKZnFyWjc1Tm40WW5HWWlWUzBCUQ?oc=5) `[媒体: Reuters | Wed, 16 Dec 2026]`
+   > *各大权威媒体报道精选（来源: Reuters）*
 
-**5.** [Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion - AP News](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5) `[媒体: AP News | Tue, 15 Dec 2026]`
-   > *各大权威媒体报道精选（来源: AP News）*
+**5.** [Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpPd1o3TjJKSVlhZm9Ycl92VHdfYXZYcGlwcW5hcDg0T3VUbVE4NHZ6VXRRNjRsUmd0WTN3ODVkNzhmVjdzMV9FbFl0dWdFNEN4NlRnRWVNWjA5SC1uRG5mb29ZYkVZUkY0TkllQ0x5YlRJbVVaMTg4Q3VmMlhPRXFlel96WXEyWHZ1T3JLcUJ0amFCc04ydHF1MU9maGxVZWhrNVBtSl9EUQ?oc=5) `[媒体: Reuters | Wed, 16 Dec 2026]`
+   > *各大权威媒体报道精选（来源: Reuters）*
 
 ---
 
@@ -136,20 +136,20 @@
 
 ### 💻 Hacker News (科技与商业) Top 5
 
-**1.** [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) `[点赞: 398 | 评论: 82 | 发帖人: zdw]`
+**1.** [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) `[点赞: 716 | 评论: 187 | 发帖人: zdw]`
    > *Hacker News 讨论链接: https://news.ycombinator.com/item?id=50912948*
 
-**2.** [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) `[点赞: 1956 | 评论: 1011 | 发帖人: edent]`
+**2.** [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) `[点赞: 2229 | 评论: 1105 | 发帖人: edent]`
    > *Hacker News 讨论链接: https://news.ycombinator.com/item?id=50906571*
 
-**3.** [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) `[点赞: 77 | 评论: 44 | 发帖人: notfried]`
+**3.** [Fiat EV for €9990](https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore) `[点赞: 62 | 评论: 68 | 发帖人: tosh]`
+   > *Hacker News 讨论链接: https://news.ycombinator.com/item?id=50917218*
+
+**4.** [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) `[点赞: 242 | 评论: 161 | 发帖人: notfried]`
    > *Hacker News 讨论链接: https://news.ycombinator.com/item?id=50914441*
 
-**4.** [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) `[点赞: 716 | 评论: 273 | 发帖人: aghuang]`
-   > *Hacker News 讨论链接: https://news.ycombinator.com/item?id=50909348*
-
-**5.** [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) `[点赞: 355 | 评论: 101 | 发帖人: sklargh]`
-   > *Hacker News 讨论链接: https://news.ycombinator.com/item?id=50910525*
+**5.** [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) `[点赞: 21 | 评论: 3 | 发帖人: Ericuka]`
+   > *Hacker News 讨论链接: https://news.ycombinator.com/item?id=50917360*
 
 ---
 
@@ -157,54 +157,54 @@
 
 ### 🐦 X (Twitter) 趋势 Top 5
 
-**1.** [Vögel](https://x.com/search?q=V%C3%B6gel) `[实时热门话题]`
+**1.** [Merz](https://x.com/search?q=Merz) `[推文讨论量: 115K]`
    > *X (Twitter) 德国 地区实时热门话题榜第 1 位*
 
-**2.** [Merz](https://x.com/search?q=Merz) `[推文讨论量: 106K]`
+**2.** [Vögel](https://x.com/search?q=V%C3%B6gel) `[实时热门话题]`
    > *X (Twitter) 德国 地区实时热门话题榜第 2 位*
 
-**3.** [Wochenteiler](https://x.com/search?q=Wochenteiler) `[实时热门话题]`
+**3.** [Scheine](https://x.com/search?q=Scheine) `[实时热门话题]`
    > *X (Twitter) 德国 地区实时热门话题榜第 3 位*
 
-**4.** [Scheine](https://x.com/search?q=Scheine) `[实时热门话题]`
+**4.** [Trump](https://x.com/search?q=Trump) `[推文讨论量: 1.4M]`
    > *X (Twitter) 德国 地区实时热门话题榜第 4 位*
 
-**5.** [#Lanz](https://x.com/search?q=%23Lanz) `[实时热门话题]`
+**5.** [Lawrow](https://x.com/search?q=Lawrow) `[推文讨论量: 13K]`
    > *X (Twitter) 德国 地区实时热门话题榜第 5 位*
-
-### 🔎 Google 每日热搜 Top 5
-
-**1.** [trail blazers – nuggets](https://www.cbssports.com/prediction/news/nuggets-vs-trail-blazers-picks-odds-prediction-use-the-polymarket-promo-code-cbssports-and-get-a-25-bonus-dec-15/) `[热搜量: 200+]`
-   > *关联焦点报道: Nuggets vs. Trail Blazers picks, odds, prediction: Use the Polymarket promo code CBSSPORTS and get a $25 bonus*
-
-**2.** [carl-benz-schule](https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/carl-benz-schule-das-soll-sich-aendern-100.html) `[热搜量: 2000+]`
-   > *关联焦点报道: Gruppe von Eltern versetzt Lehrkräfte in Angst: Jetzt soll die Grundschule einen höheres Tor bekommen*
-
-**3.** [präsident der ukraine](https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html) `[热搜量: 1000+]`
-   > *关联焦点报道: Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende*
-
-**4.** [abfindung](https://www.zeit.de/campus/angebote/howitworks/2026/28-umgang-mit-unsicherheit/index) `[热搜量: 200+]`
-   > *关联焦点报道: Vom Umgang mit der Unsicherheit*
-
-**5.** [fahndung](https://www.bka.de/DE/IhreSicherheit/Fahndungen/Personen/BekanntePersonen/Schwere_Brandstiftung_Jena/Sachverhalt.html) `[热搜量: 500+]`
-   > *关联焦点报道: Fahndung nach Personen - Schwere Brandstiftung*
 
 ### 📰 主流权威要闻 Top 5
 
-**1.** [G‑20‑Gipfel: ++ Merz nennt Putins Auftritt „ziemlich schwach“ und Lawrows Konter „etwas hilflos“ ++ Liveticker - WELT](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc1JaVXgxMHRMTExBRnZpdm51OW9aRkVIeXc4MDJfNHpDbHRMNVJkUzQzSUpaZUFFWUoxLS1XOUZsbjdLR3VHT2t2dEQxcGJUbUF2eXl2cThDVEMzM19IRmNpQkQ2X3plUldsUnJ3VXlOelpYNGo2OW5rbk1yclZGMHhzYjlzZGVrRkV6em5pRlJ5R1RPVUhkYjZxSmhiZ2dWZnlsM2xqMmN4Zm1zNVpVMWtHWDdHdC00aURyU05MbGlaZEtlWC1LOXZJdndaanVYRkx0RW9yWldyRDlKTFB1YlVmY1dmcVY1SEZLbW5XRTRNWUgtLXhsMGV2Z0x3dU0?oc=5) `[媒体: WELT | Tue, 15 Dec 2026]`
+**1.** [„Es wird jetzt ein bisschen ruppiger“, sagt der Minister über Union und SPD ++ Liveticker - WELT](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVhlTC1qdDJPUV95NHBoRGh5YmVnWHgydVFHSHVrdXFLbnNhUFRPN2FfcjFmWktNVDFEWmdEU2hyWFJkSnk5MUw2cVB3OGlrYVM0cU5BMnR4Q2hjdHNHOUlPQjJXc1VfeFlyOFpfRUVNX0FqX3NUWi0xWTVwV3c5X0RRc0Z4N3V0QWE0ZmFvU3ROaW03QVJIbG1YZWpGWW0weHJkOVFBZ29WblZ1c3o0VnhnUG5nSlRQR3BRVS00Q3JtYTljYVpTek5aQkhGaE1CQWl0S045SWJsOUtNNHhNeWlnNHpPWnFWNko2QWw0Y19jeVk?oc=5) `[媒体: WELT | Wed, 16 Dec 2026]`
    > *各大权威媒体报道精选（来源: WELT）*
 
-**2.** [Medienstaatsverträge: Öffentlich-Rechtliche wollen weiter aus Sachsen-Anhalt berichten - DIE ZEIT](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbENlRTN0TDlBcmZrekhqYzZUUVZFS29FVWN1djBwN1g1OTZURVc0eUxQSjhoLWJlWDRNcWxFa2o4eHRQVUd4bFozaEN4T0NqMmxDRFFkbXFGVkszTHVOSkFvV19mVVU1Wkl2UjBLTDF4NUZ1NEFONXFwUUY1dHBUVDRMSzhNajZBX184T1Ixd3NsMnptenAxNnRCbm5WZjVNdnZ3amNn?oc=5) `[媒体: DIE ZEIT | Tue, 15 Dec 2026]`
+**2.** [Sachsen-Anhalt: BSW verteidigt geplante Kündigung von Rundfunkstaatsverträgen - DIE ZEIT](https://news.google.com/rss/articles/CBMiswFBVV95cUxOak9jbV9ZN29WbGwxRHNnNXJkVjhuWVNBLTlJUzllZm1NSUtzbW5yRnh3UnJsOFRzWmlKMU1OWGw2ZnVFSFNqSjdFVy1VSWNIR0FGWThIam9RdjZmbVFYQXJ0WTZQNEhrZkVvemhnNVpaaTNVd2ZEemZseVlia3FuSE1sRUZmWkg4OEx0UDI5ZU56dEVVaUhQYzZyajhhaUFzbkVKUFBheG41TVlyWjJibWJiQQ?oc=5) `[媒体: DIE ZEIT | Wed, 16 Dec 2026]`
    > *各大权威媒体报道精选（来源: DIE ZEIT）*
 
-**3.** [Ukraine-Krieg aktuell: Selenskyj bietet Rücktritt an – unter einer Bedingung - T-Online](https://news.google.com/rss/articles/CBMixwFBVV95cUxQMUZ3TWttVjRveWhUbmgzX242NFU3WmoyWEl6WUt5eElyU0FYUlN4YjhPWmd6bmpZWnBaZEc0N1hZTGNyRV81alRsSFRGRXdQclBwY1ROb1hSeE1MSDVDajJBdXFpWmpTZEUwazY0VmduOUdmSFNZeldDU2VSWGZxUjVNSnBudUxoMnp5TE9sNFVhb25OMXBmdXF5T2YzMzlGVlRTdVJwbVlncW9fbU1KMXc3TzBwSm1LU3RUdHRnLWFzR2J2RG5B?oc=5) `[媒体: T-Online | Wed, 16 Dec 2026]`
+**3.** [Trumps Show, Putins Gewinn – fünf Lehren aus Miami - STERN.de](https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3FoWUVxcHNiM0ZRd0VqQjVYSE9vM1hndW9rU3A3YVMtbGMwTXZxcld0Rk5EX2s3TU0tZG9xUkhWc2pla0VKaEg5QUpZMVJzLXpSSVBIV0ZTTW4tQjhhS25xVjhHWWg1WDI4eWg3b1FlcmZWZnlRandUOXZ0dWNNQWJXT0FPNGtJNUQwenNrQ1B5N1FUQ1B0VXNwa2R4R0pQVzdrdk5zbEZFNGJkcFE?oc=5) `[媒体: STERN.de | Wed, 16 Dec 2026]`
+   > *各大权威媒体报道精选（来源: STERN.de）*
+
+**4.** [Krankenkassen vor großem Umbau: Bis zu 400 Euro Selbstbehalt und neue Gebühren - WELT](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY3VfZ0NxanJxTnBvakZaQnFHeWZDdjB3eW1zakNTUmZLblpFUWpKV2h6UHgtU3pLcGVnS0J0UUVKZXdDSFRoS1JqMnJWVkhWSkJaeF9fUlJULWt5S29GOWVRV1lBT190NkRPWGRPYnI0ZE9aMktxMkxkTC1HZnVKRm1obHZIMWtQRmtsczNYVWwtbmFPam50ZXI0X3haWWVhMjdDaHZnSzEyMkVDNjR0VGMyZ2FXbkdueFNWcnZxZ2doUHZ2NVQ3eGRsZUNDTHlJZjdvOU1NS0d6LUFNbTNXSW8ycVd5Y3VaRkZRQw?oc=5) `[媒体: WELT | Wed, 16 Dec 2026]`
+   > *各大权威媒体报道精选（来源: WELT）*
+
+**5.** [Ukraine-Krieg aktuell: "Hilflos" – Merz legt gegen Putin und Lawrow nach - T-Online](https://news.google.com/rss/articles/CBMivgFBVV95cUxPR2lEbjFRRVJEN25RNnZ5eHdIQks5SE9kZUFBOTI3b1otUUViQ3VBME56ZUxCQ1pqbTUzX3g2Y2J5MEkwaXNZTnd3bTU1OExYemRqQktOYTE0RG5qdUlYc3BaZlpoR1kycWFkV3IxZFJOVVZ3dnJENUlISHF2NnNnRktWLVJJUVpfZU5nVDl5WHBFQkQ0M3RWUjlpZU12R3ZpQXVPQ1dzbjJLeExpckRteUhYakVZREU5ZWtKeFVn?oc=5) `[媒体: T-Online | Wed, 16 Dec 2026]`
    > *各大权威媒体报道精选（来源: T-Online）*
 
-**4.** [G20-Gipfel: G20-Abschlusspapier erwähnt weder Ukrainekrieg noch Klimaschutz - DIE ZEIT](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3YyeXRDblhFaE1IMmc2RUZDZE1iazNIZVM4bDMtRXh6U2dCblE2Z3JoWmZ3RHFDZkU5ZGo3T1IyV3M2akFCbmRyTjlxOF96VGVtM0VaYUc2aXh1M1M2UG5PTDJWbzNvTUFob3AxcjdwNmUzUEhrZl9ZNzZVYVpuRkIzQzVLaWszMHFoRlpLVXZBOHlmeEtSUFhDR1pRX21SMTc5UDd6Qng?oc=5) `[媒体: DIE ZEIT | Tue, 15 Dec 2026]`
-   > *各大权威媒体报道精选（来源: DIE ZEIT）*
+### 🔎 Google 每日热搜 Top 5
 
-**5.** [Rigaer Straße 94 Vier Wohnungen in Berlin-Friedrichshain geräumt – Polizeieinsatz beendet - Tagesspiegel](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcHVUcDVDY185Mkk5STg3X3NqNmVObHRENXdPUHNxX2JHYnl0NHIyTy00b0NiZm9uY2F4Z2JMVTZnV1p1ZUcwYWI4akNTZUl4bS13WkhoWnBqMThtX0VtMzVNV21UOW5vcDI3RDNfRUcxQ0VSc1BGdXNyZGdqYTZod3Vrci1fR0ttNThJSy1IN2dhNDluWDRXLUNkY3ptVmROcUxSLVFaaWI3c3JaY0xMYkJ3RDF4cVYtY1ctM3RwUF9oRTBoM2o2Mi12RTRmMnZJaEh6VlhYanNsQmFnYTh4eGpqRTIyUkE3SWNJ?oc=5) `[媒体: Tagesspiegel | Tue, 15 Dec 2026]`
-   > *各大权威媒体报道精选（来源: Tagesspiegel）*
+**1.** [glühwein-tasse](https://www.bild.de/regional/bayern/weihnachtsmarkt-bayreuth-amt-verbietet-gluehwein-tassen-wegen-2-buchstaben-6b1e77aa8324fcf23b742c3a) `[热搜量: 1000+]`
+   > *关联焦点报道: Weihnachtsmarkt Bayreuth: Amt verbietet Glühwein-Tassen wegen 2 Buchstaben*
+
+**2.** [bosna i hercegovina](https://n1info.ba/english/news/bosnia-households-spend-highest-share-of-budgets-on-food-in-europe-despite-near-lowest-outlay/komentari/) `[热搜量: 200+]`
+   > *关联焦点报道: Bosnia households spend highest share of budgets on food in Europe, despite near-lowest outlay*
+
+**3.** [u-boot](https://www.focus.de/politik/ausland/russland-kann-mit-seinem-neuen-atom-u-boot-perm-amerikanischen-flugzeugtraegern-im-atlantik-gefaehrlich-werden_8c225301-c471-47b2-9ac1-f026069087dc.html) `[热搜量: 100+]`
+   > *关联焦点报道: Russland kann mit seinem neuen Atom-U-Boot „Perm“ amerikanischen Flugzeugträgern im Atlantik gefährlich werden*
+
+**4.** [zwangsräumung](https://rp-online.de/nrw/panorama/zwangsraeumung-in-koeln-katharina-bolte-jetzt-im-pflegeheim_aid-160079771) `[热搜量: 500+]`
+   > *关联焦点报道: Nach Zwangsräumung in Köln: 91-jährige Katharina Bolte muss erneut umziehen*
+
+**5.** [werder news](https://www.n-tv.de/sport/fussball/Klub-Boss-Dreesen-schickt-eine-deutliche-Botschaft-an-die-Bayern-Stars-id31651208.html) `[热搜量: 200+]`
+   > *关联焦点报道: "Nehmen Entwicklung ernst": Klub-Boss Dreesen schickt eine deutliche Botschaft an die Bayern-Stars*
 
 ---
 
@@ -212,53 +212,53 @@
 
 ### 🐦 X (Twitter) 趋势 Top 5
 
-**1.** [#女皇の招集令](https://x.com/search?q=%23%E5%A5%B3%E7%9A%87%E3%81%AE%E6%8B%9B%E9%9B%86%E4%BB%A4) `[推文讨论量: 12K]`
+**1.** [#myBESTpixiv2026](https://x.com/search?q=%23myBESTpixiv2026) `[实时热门话题]`
    > *X (Twitter) 日本 地区实时热门话题榜第 1 位*
 
-**2.** [#クリスマスはマックのパーティーセット](https://x.com/search?q=%23%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AF%E3%83%9E%E3%83%83%E3%82%AF%E3%81%AE%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BB%E3%83%83%E3%83%88) `[实时热门话题]`
+**2.** [#夜はガッツリ倍てりやきマックセット](https://x.com/search?q=%23%E5%A4%9C%E3%81%AF%E3%82%AC%E3%83%83%E3%83%84%E3%83%AA%E5%80%8D%E3%81%A6%E3%82%8A%E3%82%84%E3%81%8D%E3%83%9E%E3%83%83%E3%82%AF%E3%82%BB%E3%83%83%E3%83%88) `[实时热门话题]`
    > *X (Twitter) 日本 地区实时热门话题榜第 2 位*
 
-**3.** [#サンタさんに一言](https://x.com/search?q=%23%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%95%E3%82%93%E3%81%AB%E4%B8%80%E8%A8%80) `[实时热门话题]`
+**3.** [#櫻坂46_BACKSLIVE_DAY2](https://x.com/search?q=%23%E6%AB%BB%E5%9D%8246_BACKSLIVE_DAY2) `[实时热门话题]`
    > *X (Twitter) 日本 地区实时热门话题榜第 3 位*
 
-**4.** [デザフェス](https://x.com/search?q=%E3%83%87%E3%82%B6%E3%83%95%E3%82%A7%E3%82%B9) `[实时热门话题]`
+**4.** [#九条の大罪プレミアイベントキャンペーン](https://x.com/search?q=%23%E4%B9%9D%E6%9D%A1%E3%81%AE%E5%A4%A7%E7%BD%AA%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3) `[实时热门话题]`
    > *X (Twitter) 日本 地区实时热门话题榜第 4 位*
 
-**5.** [#ウエルシアからのクリスマス](https://x.com/search?q=%23%E3%82%A6%E3%82%A8%E3%83%AB%E3%82%B7%E3%82%A2%E3%81%8B%E3%82%89%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9) `[实时热门话题]`
+**5.** [#大鉄千大会2026冬](https://x.com/search?q=%23%E5%A4%A7%E9%89%84%E5%8D%83%E5%A4%A7%E4%BC%9A2026%E5%86%AC) `[实时热门话题]`
    > *X (Twitter) 日本 地区实时热门话题榜第 5 位*
 
 ### 📰 主流权威要闻 Top 5
 
-**1.** [トランプ大統領と習近平主席、会談開始…Ｇ２０サミット終了後の米フロリダ州マイアミで - 読売新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE93ei0tN25QRkYtWUhyWDVPTkNTdDkwVWpveWdoMHhDajVTTnRzZmwxNlotWldhaWpnS2FkUExLcmlRR2J0TnBVclotUzc2MTREeWtuTExMY2pKVXhUOWNEZ053?oc=5) `[媒体: 読売新聞 | Tue, 15 Dec 2026]`
+**1.** [米中首脳会談でトランプ氏「台湾の指導者の考えや行動を支持しない」、習主席に理解示す…新華社報道 - 読売新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DbnRhTXhCUmRIZGhLNFlaNGVfNUR5aTFZSnh3djNzOVlWQkczN29kUGJ3cEdKdGE4SVBSM29jQ2hDZXlLc3RyaUdudnNlUGRXNEdoLTN6ampDbjBCbHRZR3FB?oc=5) `[媒体: 読売新聞 | Wed, 16 Dec 2026]`
    > *各大权威媒体报道精选（来源: 読売新聞）*
 
-**2.** [なぜ小泉防衛相に直接報告せず 陸自トップ「私の中の判断」3尉死亡事件で逐次情報把握も - 産経ニュース](https://news.google.com/rss/articles/CBMidkFVX3lxTE9SZE9rTXYtRG5uV2hxTUxBalI1X0ZFSF9iQ3I3SUk3dkctMUx5ejI0bVE4SkEwb1paVkNrbGpkcEwtMl94TkxNeDR3ekNGZWE3NlhlTFF6RGExTlljdm10M0tqZWpUMGFBZjFuT1BBU2stQ0ZiVGc?oc=5) `[媒体: 産経ニュース | Wed, 16 Dec 2026]`
-   > *各大权威媒体报道精选（来源: 産経ニュース）*
-
-**3.** [露とウ捕虜交換 初日各500人解放 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GSU53bzBrNW8tYV9adW9LcEdaN19wSVlnbnljelVOWEZfUDNCUWdoaVZtUlRzdWk3OVVjbmo2Y1ZfT1YySGtyTFdGaEtoQUtu?oc=5) `[媒体: Yahoo!ニュース | Tue, 15 Dec 2026]`
+**2.** [小売り各社 食料品減税へ準備加速 - Yahoo!ニュース](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ScjNQQkxJSU9ZVkdVQVdOQV9ZTGdlbXhyUjJQdjJIUlVQa1JUcTdKbW5waEgxMVRvMFJLYzNrbUpTWk85eV81TGpiQ3RvN1dN?oc=5) `[媒体: Yahoo!ニュース | Wed, 16 Dec 2026]`
    > *各大权威媒体报道精选（来源: Yahoo!ニュース）*
 
-**4.** [Ｇ２０閉幕、米国が「ドラル宣言」発表も…ウクライナ侵略や気候変動への言及なくブラジルが署名拒否 - 読売新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE52VW95SEFyS2tDc080WjJGOGNMcWNxeTZhTEdabGl5cXFsbTkzeTdvM2NiRUlhbVNlX25qMGtReGVpVXdNSXJDakdxb3lvY2xBUlRPMmMwTE1TaWVmVHRweW1R?oc=5) `[媒体: 読売新聞 | Wed, 16 Dec 2026]`
-   > *各大权威媒体报道精选（来源: 読売新聞）*
+**3.** [立憲・羽田氏ら、16日午後にも離党届を提出 新党結成へ調整 - 毎日新聞](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCWWxIX0VjeE1YU2t0R21TbjNiMWVBbURrWWdlZDdsbnBhWE0zcEVoXzNEVVJlMHVuaC1YcDQ5Y3ZUa2Y1eE5uQXo5VzlWMlN5bnhkdFdBTXRtX3N6d05xNkRZVENfYmZ0?oc=5) `[媒体: 毎日新聞 | Wed, 16 Dec 2026]`
+   > *各大权威媒体报道精选（来源: 毎日新聞）*
 
-**5.** [20日(日)は南岸低気圧が通過 東京都心など平野部でも雪の可能性 - ウェザーニュース](https://news.google.com/rss/articles/CBMiVEFVX3lxTE92T1lGR1paQkRiNmY5T19TMUplMUNSOG9adDdfRlI5MUYtSzJZcm1uSWs4dEhOUUxLMEpFZkhVQ3J5bHZrRFZpcnU4bEV1VURzTDVjMw?oc=5) `[媒体: ウェザーニュース | Wed, 16 Dec 2026]`
-   > *各大权威媒体报道精选（来源: ウェザーニュース）*
+**4.** [トランプ氏、和平求めているのはプーチン氏でゼレンスキー氏ではないと主張　G20閉幕 - BBC](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ed3g2WGM0MkhkVldPTWdpQll4cUc5Tk1rWDhvT3lYa1pnX0hYVU5FYUZrbE95cEpGdks2WTF3anZQVEhsaFoyVkJ4UjBpMzRkS3Vpa28zT1VpVXJnN2VJctIBZkFVX3lxTFBqVEZqTDFONHRuWm1hNHJRM045eU9CazU0OTZmNi1PQUhUdzlWbzI4QTNxSE9pYl80NV9kMzFleDIwaWpzV2hYaUJQdjlTSml6bjlJUXk4VkJYVGNMandzQTA1S0QyZw?oc=5) `[媒体: BBC | Wed, 16 Dec 2026]`
+   > *各大权威媒体报道精选（来源: BBC）*
+
+**5.** [陸自隊員死亡は「小泉氏自身が検証対象。国会に委ねよ」参院で訴え [いのちの党（旧党名：れいわ新選組）] - 朝日新聞](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGZkN5TGY0bkZWbzVWRXF6NnA2UjhPSlF0YkFhQ1pENlZkTXc0SUVNemNoYjhvY3o3ZVBKSXZQNjRKZXhzUVQxUlpKTEx0NTN6OC14TGpYZ0lKZVdacU15TUN0SVYtUGM?oc=5) `[媒体: 朝日新聞 | Wed, 16 Dec 2026]`
+   > *各大权威媒体报道精选（来源: 朝日新聞）*
 
 ### 🇯🇵 Yahoo! JAPAN 热点要闻 Top 5
 
-**1.** [米大統領 台湾巡り習氏に理解示す](https://news.yahoo.co.jp/pickup/6606439?source=rss) `[发布时间: Wed, 16 Dec 2026 05:12:40 GMT]`
+**1.** [クマ対策 狩猟税免除の対象拡大へ](https://news.yahoo.co.jp/pickup/6606471?source=rss) `[发布时间: Wed, 16 Dec 2026 08:54:47 GMT]`
    > *雅虎日本国民级每日焦点关注议题第 1 位*
 
-**2.** [G20 米大統領の歓待で日中に差は](https://news.yahoo.co.jp/pickup/6606435?source=rss) `[发布时间: Wed, 16 Dec 2026 04:47:29 GMT]`
+**2.** [アスベスト労災認定 年千人超続く](https://news.yahoo.co.jp/pickup/6606472?source=rss) `[发布时间: Wed, 16 Dec 2026 09:07:01 GMT]`
    > *雅虎日本国民级每日焦点关注议题第 2 位*
 
-**3.** [3尉死亡 防衛相の責任問題が浮上](https://news.yahoo.co.jp/pickup/6606438?source=rss) `[发布时间: Wed, 16 Dec 2026 05:07:15 GMT]`
+**3.** [子が夜泣き 眠れぬ母が集うカフェ](https://news.yahoo.co.jp/pickup/6606478?source=rss) `[发布时间: Wed, 16 Dec 2026 09:14:34 GMT]`
    > *雅虎日本国民级每日焦点关注议题第 3 位*
 
-**4.** [ウ大統領 戦争終結するなら退任も](https://news.yahoo.co.jp/pickup/6606427?source=rss) `[发布时间: Wed, 16 Dec 2026 03:06:35 GMT]`
+**4.** [妻の事故時SP不在は防衛相の判断](https://news.yahoo.co.jp/pickup/6606480?source=rss) `[发布时间: Wed, 16 Dec 2026 10:16:51 GMT]`
    > *雅虎日本国民级每日焦点关注议题第 4 位*
 
-**5.** [タワレコなぜ今CDプレーヤー発売](https://news.yahoo.co.jp/pickup/6606432?source=rss) `[发布时间: Wed, 16 Dec 2026 04:08:52 GMT]`
+**5.** [生徒から暴力 教師たちの苦しみ](https://news.yahoo.co.jp/pickup/6606482?source=rss) `[发布时间: Wed, 16 Dec 2026 10:55:18 GMT]`
    > *雅虎日本国民级每日焦点关注议题第 5 位*
 
 ---
@@ -267,53 +267,53 @@
 
 ### 📰 主流权威要闻 Top 5
 
-**1.** [Border Patrol agent charged with murder in death of Alex Pretti in Minneapolis - The Washington Post](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGhKN0paWGhWOUR1Y0dkdW9QT3h3SUpwMVdfbENTVmF2SzNYWm5GckhJQk5FeW5HekN0RklqN3hNR1FjdUVQeHlnN084WTc3OWhkb2tnZ0Y2cXlCYVVfUlNPc1ZBMndTREtSTXRSOTJydjlwSGJNVWJCajl4OTdtVW9idzA2NzE2X2UwdENud3dWcm9LdktiY0xVN1BrdUJ3ZFpWNS1uT2dmWU9vRHc5SHRDLUdadll4MnBDbm10WDB6T0ZybUpMYg?oc=5) `[媒体: The Washington Post | Wed, 16 Dec 2026]`
-   > *各大权威媒体报道精选（来源: The Washington Post）*
+**1.** [Trump Brings the G20 Into His World, on His Terms, and With His Brand - The New York Times](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTDJlR1pVMGpDVjc4d2xUN253alVpUDF2MkdWMGxmenFMLWRadUdxSURucEZvYXRsUFNLQkFXeE5QSEtWS3ZDV2N0RVRaVHR3TWRkM1otOTd5d3VfRGdrVDNHWUpmMkdTMHZjTEVXX3AwZXJNTzNvTElJM1ZYX3NPQUhLZw?oc=5) `[媒体: The New York Times | Wed, 16 Dec 2026]`
+   > *各大权威媒体报道精选（来源: The New York Times）*
 
-**2.** [Divisions over Ukraine overshadow Trump's G20 summit - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydGNiYTBMQjJhcW5BdjVhSXdRM2VaOE9Jc2xkTVFjNzB6ZnBXbmtMRXBwdjV4Ql9JdXA5NTlrb3A5N01id0dMdkZoNDFpUjBGY0M0OTRWVFRfLW8?oc=5) `[媒体: BBC | Wed, 16 Dec 2026]`
-   > *各大权威媒体报道精选（来源: BBC）*
-
-**3.** [Off-duty CBP officer feared for his and daughter's life before fatally shooting educator in San Francisco, police say - CBS News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWNEUTJ6NDQtaUVEN1NuT1RJckstRlpjZ1JTTmxhRkxwZlhUZmVQM0lSYVd3ZmFlMWQ0YTV5RDNGRWUwSjZEVHl1RkpXTDVHTGZVZVR6WkpQRTFIOWdyTEU1S3I5eV9MMmtEUVNTLVZNcU94NUhzaDVMMHoyMmYxR2pPRV8zV1FRcGVGN3htWnhvRjZyTXJpNWtLTl8zRzlTU0tVUDhROGpsTms?oc=5) `[媒体: CBS News | Wed, 16 Dec 2026]`
-   > *各大权威媒体报道精选（来源: CBS News）*
-
-**4.** [Trump-Xi bonhomie conceals deep US-China tensions - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXdjN0hNSG5wOTFuSzZDMWdVRXd6TU5sSmwweDFoOUwwSmtmZDFGb1hLWmJ2anZLU1F1UFBkX28xa3A3dV9CT2FQc2xiZkE3QWlNaFpyQ1dMeHQzNEFXOG5uZHlDS3ZSSi00WEhEVDlzZ05mc2xXbHYwWk56RFd3OWwtM3M?oc=5) `[媒体: Financial Times | Tue, 15 Dec 2026]`
-   > *各大权威媒体报道精选（来源: Financial Times）*
-
-**5.** [EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5) `[媒体: Reuters | Wed, 16 Dec 2026]`
+**2.** [US Border Patrol agent charged with murder in Alex Pretti killing - Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5) `[媒体: Reuters | Wed, 16 Dec 2026]`
    > *各大权威媒体报道精选（来源: Reuters）*
+
+**3.** [Full Video Shows Olivia Kim Quinn Following, Threatening CBP Officer Before Killing - KQED](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHpZUGk0MHYxa1ZZQTlzTTZCdGN2dXllTjQybXFNMjdsb3FNZVh3cXhQWWNZWUItSzVjZF94T3ZaQldoY3puRDRCU0thTWNjWVhja3gwdTg2N2VaWWIta3F2cklQbXhxVDAyY1c3ZzRVWFhiSWhPdHFxSDFYd2Q3UUw5MndLdUM5dFVjbjBXVTNxeHBFNmVncWg1ZExtUUtQLWJSR29aTQ?oc=5) `[媒体: KQED | Wed, 16 Dec 2026]`
+   > *各大权威媒体报道精选（来源: KQED）*
+
+**4.** [Piers Morgan responds to Milwaukee mosque shooter citing him as ‘inspiration’ - The Hill](https://news.google.com/rss/articles/CBMidEFVX3lxTE02al91YTVTSWpVYmYwcVZwZ0JKWWdnSnV2SHFwRFlNdEsyVERwSVZTcGc1a1FIcDl4UlpiLW53aUpJejNPSGsybVQ0WTJtZ0Z6N1I4d2I3bFkya1JpV3lnLTZXcFZ3M0l3ckdRWTZTNmprb1ZM0gF6QVVfeXFMTWFIMkQxcEJRQVlxMHI5MEVEc1ZTWFN3aW01cFVTLWJKZnQyRGxzNUZFUnZ4dUJIQTZNcjlodENQT3doclpURFY0WU1OdDJoOEVyQUFvV0NWYThEdUgtcllab3Q0ZERRbjF0VG5wcExzMGd2aTVwWmgtTkE?oc=5) `[媒体: The Hill | Tue, 15 Dec 2026]`
+   > *各大权威媒体报道精选（来源: The Hill）*
+
+**5.** [Trump says he thinks Putin wants to make a deal and Zelenskyy does not - CBS News](https://news.google.com/rss/articles/CBMiekFVX3lxTFB5THpUM21sU3RMTEhZSlU4clU4d0hMRjdEWGZ2Z09QUnRUdWNUWXd0NzVtdm05cU42NS1NZ2c2U0VtVk5TVndlRzRscmVNQXlxSFFiQ1VHYnRMeUYtaEk3TzNDdDlkYmdrejJrSl9BRG1tVXM5MGstdkVn?oc=5) `[媒体: CBS News | Tue, 15 Dec 2026]`
+   > *各大权威媒体报道精选（来源: CBS News）*
 
 ### 🔎 Google 每日热搜 Top 5
 
-**1.** [cole hutson](https://www.sportsnet.ca/nhl/article/hutson-vs-hutson-is-cole-already-better-than-lane/) `[热搜量: 200+]`
-   > *关联焦点报道: Hutson vs. Hutson: Is Cole already better than Lane?*
+**1.** [school closings](https://www.clickondetroit.com/weather/2026/12/15/metro-detroit-school-closings-check-the-list-for-tuesday-dec-15-2026/) `[热搜量: 5000+]`
+   > *关联焦点报道: Metro Detroit school closings: Check the list for Tuesday, Dec. 15, 2026*
 
-**2.** [esquire](https://www.nytimes.com/2026/12/15/books/hidden-gems-books-favorites.html) `[热搜量: 500+]`
-   > *关联焦点报道: Our Favorite Hidden Gem Books of 2026*
+**2.** [acton maine](https://www.bostonglobe.com/2026/12/15/metro/maine-fire-six-people-unaccounted-for/) `[热搜量: 100+]`
+   > *关联焦点报道: Six people dead following house fire in Maine, officials say*
 
-**3.** [kevin hart](https://latination.com/dwayne-johnson-tears-kevin-hart-crashed-interview) `[热搜量: 200+]`
-   > *关联焦点报道: Dwayne Johnson was left in tears after Kevin Hart crashed his interview*
+**3.** [bailapudi yeswanth](https://www.iplt20.com/videos/s-staggering-inr-1525-cr-bid-srh-get-b-yeswanth-in-exciting-bidding-war-hyt1ab) `[热搜量: 200+]`
+   > *关联焦点报道: Staggering INR 15.25 Cr bid! SRH get B Yeswanth in exciting bidding war*
 
-**4.** [black panther](https://abc7ny.com/videoClip/20167148/) `[热搜量: 200+]`
-   > *关联焦点报道: Letitia Wright had plenty to say about the massive scale of 'Avengers: Doomsday'*
+**4.** [vendula valdmannova](https://robinhood.com/us/en/prediction-markets/tennis/events/7c13cff0-3d82-412f-bcab-6b9491a265a7/) `[热搜量: 200+]`
+   > *关联焦点报道: December 17, 2026: Alan Magadan vs Adhithya Ganesan Tennis Prediction Market*
 
-**5.** [jarred shaw](https://www.dallasnews.com/news/texas/article/jarred-shaw-family-reunion-22581082.php) `[热搜量: 200+]`
-   > *关联焦点报道: Former Carter HS basketball star Jarred Shaw returns to D-FW after Indonesian prison pardon*
+**5.** [ub football](https://www.espn.com/mens-college-basketball/game/_/gameId/401920802/auburn-mtsu) `[热搜量: 5000+]`
+   > *关联焦点报道: Auburn 87-64 Middle Tennessee (Dec 15, 2026) Final Score*
 
 ### 🐦 X (Twitter) 趋势 Top 5
 
-**1.** [Wemby](https://x.com/search?q=Wemby) `[推文讨论量: 19K]`
+**1.** [Jokic](https://x.com/search?q=Jokic) `[推文讨论量: 14K]`
    > *X (Twitter) 美国 地区实时热门话题榜第 1 位*
 
-**2.** [Cavs](https://x.com/search?q=Cavs) `[推文讨论量: 10K]`
+**2.** [Tamara](https://x.com/search?q=Tamara) `[推文讨论量: 26K]`
    > *X (Twitter) 美国 地区实时热门话题榜第 2 位*
 
-**3.** [Tamara](https://x.com/search?q=Tamara) `[推文讨论量: 18K]`
+**3.** [Ethan](https://x.com/search?q=Ethan) `[推文讨论量: 90K]`
    > *X (Twitter) 美国 地区实时热门话题榜第 3 位*
 
-**4.** [Pretti](https://x.com/search?q=Pretti) `[推文讨论量: 97K]`
+**4.** [Ja Morant](https://x.com/search?q=Ja%20Morant) `[实时热门话题]`
    > *X (Twitter) 美国 地区实时热门话题榜第 4 位*
 
-**5.** [Bucky Irving](https://x.com/search?q=Bucky%20Irving) `[实时热门话题]`
+**5.** [Good Wednesday](https://x.com/search?q=Good%20Wednesday) `[推文讨论量: 18K]`
    > *X (Twitter) 美国 地区实时热门话题榜第 5 位*
 
 ---
@@ -322,54 +322,54 @@
 
 ### 🐦 X (Twitter) 趋势 Top 5
 
-**1.** [Putin](https://x.com/search?q=Putin) `[推文讨论量: 238K]`
+**1.** [The BBC](https://x.com/search?q=The%20BBC) `[推文讨论量: 173K]`
    > *X (Twitter) 英国 地区实时热门话题榜第 1 位*
 
-**2.** [Burnham](https://x.com/search?q=Burnham) `[推文讨论量: 133K]`
+**2.** [Burnham](https://x.com/search?q=Burnham) `[推文讨论量: 141K]`
    > *X (Twitter) 英国 地区实时热门话题榜第 2 位*
 
-**3.** [Trump](https://x.com/search?q=Trump) `[推文讨论量: 1.4M]`
+**3.** [Putin](https://x.com/search?q=Putin) `[推文讨论量: 218K]`
    > *X (Twitter) 英国 地区实时热门话题榜第 3 位*
 
-**4.** [Tamara](https://x.com/search?q=Tamara) `[推文讨论量: 19K]`
+**4.** [Trump](https://x.com/search?q=Trump) `[推文讨论量: 1.4M]`
    > *X (Twitter) 英国 地区实时热门话题榜第 4 位*
 
-**5.** [Aslan](https://x.com/search?q=Aslan) `[推文讨论量: 72K]`
+**5.** [#tvlicence](https://x.com/search?q=%23tvlicence) `[实时热门话题]`
    > *X (Twitter) 英国 地区实时热门话题榜第 5 位*
 
 ### 📰 主流权威要闻 Top 5
 
-**1.** [G20 latest: Trump reacts to leaked UK ambassador's memo about him and Putin - Sky News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNnZCeUkwV3ZnZVVCTzNBUjdNUzhJMGJGSFY5NURMTURYRHpad1dPQU10VFJ0OV9JTTVZSkZOZTV2RlBkMVJRQkR6OHNtTXB4bnZrWEVEMXFhZlVHczdOM0gxQlNncDdvOFhFZFVsdWFRSmhWMW5LRHRCRUp5VGFmdEdxNFZrRktKNjFz?oc=5) `[媒体: Sky News | Tue, 15 Dec 2026]`
-   > *各大权威媒体报道精选（来源: Sky News）*
-
-**2.** [Every UK household to pay £150 levy to fund the BBC - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxOWU9lakdFVlUtT3ktSjdPX1pobElVZVZ3Q3NXZEp1UHRSSjgzaHVWaG9ERmxOSlJzTmMzUFN2ckQ0bVpNV3M0QzB5VzdJMWZXck9RTnc3dGhac1lxOVNaemllMFd2M3Mydkstcnd6TkpIbFR6aVlLbWlRSS1nQ2hhVEVEeW4?oc=5) `[媒体: Financial Times | Wed, 16 Dec 2026]`
-   > *各大权威媒体报道精选（来源: Financial Times）*
-
-**3.** [Man murdered 'soulmate' before keeping her in freezer for almost three years | ITV News - ITVX](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTVDVm9RRDJnNXpGRktiLUxoMlpYempiNkZza3dPTzN0N0hwTWVhLUppeHN2N1Y5bHV6WHVYaWJaaDRQdUJqNGE5T3VRYWR5ZnVVNk5UMldKUm9sN2JkbW41ZVBsNUc0MHJHcG1NZEd1OTNXREVFWHRPb3FpZ1p1ODJOdE1RN0lzcXRiZldWSkhWSXN6NWVSUHFXYkVFa2VvZUxXWDdNUzVVbTFIWFZaSQ?oc=5) `[媒体: ITVX | Tue, 15 Dec 2026]`
+**1.** [Every household to pay £150 levy to replace BBC licence fee, Burnham reveals | ITV News - ITVX](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYzR3b3dBbHZmRmdOOC1oVUJZYUlvM1B2NXFxYTJmTTdqVnBZT2xOeHFYMkZDNXN5RjBjRHBwRW5MaFI3RnVsOVB5Q2ZoLWh2aGFrcG9FMy1nblB2R20yenk3el9VWTk4SHhuSzAtTjBxX3ZuYzU0LXdjZmwweTBPOTlWWHg2WTkyOUo4UGVZa1ZnNUtsVkdGbjFTVEJVWlNfelQwSkM0eEt2N2tYUDhR?oc=5) `[媒体: ITVX | Wed, 16 Dec 2026]`
    > *各大权威媒体报道精选（来源: ITVX）*
 
-**4.** [US trade chief dismisses UK leadership on AI at G20 - POLITICO.eu](https://news.google.com/rss/articles/CBMiggFBVV95cUxObWpfeDN3VVVjVVlTLXRpNVVvbVEyOU5iSE9hamJjVjVOSE5fVG1ENHYwNWhqek9XQWVuNHdzRDdtZVc1d2VyRjh2bWtaX1JobUFfUXZQeGtfYklXYmdTQkZrQ0hpbTBwaEE1MFJlUDZSamN5NjJXMWJnWHVGbk1fQW13?oc=5) `[媒体: POLITICO.eu | Tue, 15 Dec 2026]`
-   > *各大权威媒体报道精选（来源: POLITICO.eu）*
+**2.** [No 10 launches inquiry after leak of UK ambassador's Trump memo - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkTnF4SE4tdWRNa3hWZW5fM2tpMGxNeHdzZ2dRRTV6SDdRUUdlelpGeFhNNUNRS3JEWnhaQ2x5bHVUdkQ2ck42MmpXUHlKTmt1dzU4LTl1anRuQzQ?oc=5) `[媒体: BBC | Tue, 15 Dec 2026]`
+   > *各大权威媒体报道精选（来源: BBC）*
 
-**5.** [Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? - Al Jazeera](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVnU4Y2J6QlgyTGtULVBOMjFZUHZHNlJkanhUeHJrNWV1YjFfeE1ReTBzVFJlZU1GVVlDZU1GT3RvWkttMmdGYk40QlBCYTdTSWg0YUFNT1E5cjNISVgwaElTTlBQNXoxZFNzbkpCU0pkX3VkS3dad0p4ZF9tbUp4SW5hTWVGYW1kTGZQZmNJZEQ1Si1KVDZ0VGx3S0had3Nzd01Fbl9R0gGrAUFVX3lxTE1mV2ZJU2g3cmxfRUtWX2prcm1TcDZXdUJaXzJnNFRJZE8tQWVXNUVVaGtDakxHczVwZDBheDJfVUNJMk54djJwU2pMRkpYRUNFMDJHbFlZMUIxdTdlX2taWkhQWE9Sa1ZHQ2RtTnlWaXpJQ0pNekRHbEZDY0VmbjhRYXVLdTg0NDR0d2RhZ1BMOUFqaFZSRnpzOGdRYkFqNGlNcnJsSHBiMFZpMA?oc=5) `[媒体: Al Jazeera | Tue, 15 Dec 2026]`
+**3.** [Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? - Al Jazeera](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVnU4Y2J6QlgyTGtULVBOMjFZUHZHNlJkanhUeHJrNWV1YjFfeE1ReTBzVFJlZU1GVVlDZU1GT3RvWkttMmdGYk40QlBCYTdTSWg0YUFNT1E5cjNISVgwaElTTlBQNXoxZFNzbkpCU0pkX3VkS3dad0p4ZF9tbUp4SW5hTWVGYW1kTGZQZmNJZEQ1Si1KVDZ0VGx3S0had3Nzd01Fbl9R0gGrAUFVX3lxTE1mV2ZJU2g3cmxfRUtWX2prcm1TcDZXdUJaXzJnNFRJZE8tQWVXNUVVaGtDakxHczVwZDBheDJfVUNJMk54djJwU2pMRkpYRUNFMDJHbFlZMUIxdTdlX2taWkhQWE9Sa1ZHQ2RtTnlWaXpJQ0pNekRHbEZDY0VmbjhRYXVLdTg0NDR0d2RhZ1BMOUFqaFZSRnpzOGdRYkFqNGlNcnJsSHBiMFZpMA?oc=5) `[媒体: Al Jazeera | Tue, 15 Dec 2026]`
    > *各大权威媒体报道精选（来源: Al Jazeera）*
+
+**4.** [George Gordon: Sister of murdered woman found dismembered in freezer feared she was next victim - The Independent](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHFfSWhMVmVzdl84Mk5VTnQxek10SDRvQ0hwd0x2RlY3LUtjSXV5YlNFZ3lyWmhOVTA0c19hMUdzdnFaNi1wZTlZLWRmcFpPYVpTbGd5UGdZcDJHZUx0MEhyNUNrS1czakgyaG9wWWpzZnluOHZBNk9RbDRTTHVZbmdicVkxSmlvUERLbEJGSXBOd1B2RGdPOXB3?oc=5) `[媒体: The Independent | Tue, 15 Dec 2026]`
+   > *各大权威媒体报道精选（来源: The Independent）*
+
+**5.** [Burnham unsure if UK should rejoin EU given unpredictable change in Europe - The Guardian](https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmFUT2VoSWV5Zk5IdGYzX0NTYTU3U2ZWSHJ5ajRkTkJ1ZFVqN2k3NFk2ZWt4UFpwTmlRTzFvR0k5Wng2NUFtRERfalZ6OHVid3lOVVdhZzNkbFY1NmNwMU91bE5RMzFLeXMyTVdfMDZyUDBSQ2Y4ZEFiejg3eC0wT3B6RTVRaDY3bjRPMi1DTU1SdVVxa2RMbTdlRQ?oc=5) `[媒体: The Guardian | Wed, 16 Dec 2026]`
+   > *各大权威媒体报道精选（来源: The Guardian）*
 
 ### 🔎 Google 每日热搜 Top 5
 
-**1.** [trail blazers vs nuggets](https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-200-bonus-4x-free-picks-nuggets-vs-trail-blazers) `[热搜量: 100+]`
-   > *关联焦点报道: Betr Promo Code FOXNEWS Unlocks a $200 Bonus and 4x Free Picks for Nuggets vs Trail Blazers*
+**1.** [dan lawrence](https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo) `[热搜量: 200+]`
+   > *关联焦点报道: South Africa v England: Brydon Carse recalled and in contention for first Test*
 
-**2.** [william hill](https://www.live-darts.com/betting-offers/william-hill-world-darts-championship-boost-offer-dec/) `[热搜量: 200+]`
-   > *关联焦点报道: William Hill Sign-Up Offer | Bet £10 Get £40 in Free Bets + EVS Epic Boost for any Luke to win World Darts Championship*
+**2.** [kent meningitis outbreak](https://www.itv.com/news/2026-12-10/family-of-girl-killed-in-kent-meningitis-outbreak-call-for-vaccine-change) `[热搜量: 200+]`
+   > *关联焦点报道: Family of girl killed in Kent meningitis outbreak call for vaccine change | ITV News*
 
-**3.** [tesla](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo) `[热搜量: 200+]`
-   > *关联焦点报道: Tesla's self-driving system approved for whole of EU*
+**3.** [cyber attack](https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o) `[热搜量: 200+]`
+   > *关联焦点报道: Dangerous AI incident could be weeks away, warns Andy Burnham*
 
-**4.** [infinity vision](https://www.imdb.com/news/ni66156066/?ref_=nwc_art_perm) `[热搜量: 100+]`
-   > *关联焦点报道: Does Avengers: Doomsday Have A Post-Credits Scene? A Spoiler-Free Guide*
+**4.** [bailapudi yeswanth](https://www.iplt20.com/videos/s-staggering-inr-1525-cr-bid-srh-get-b-yeswanth-in-exciting-bidding-war-hyt1ab) `[热搜量: 200+]`
+   > *关联焦点报道: Staggering INR 15.25 Cr bid! SRH get B Yeswanth in exciting bidding war*
 
-**5.** [perijove covid symptoms](https://www.lbc.co.uk/article/what-covid-19-variant-perijove-world-health-organisation-5HjdpWZ_2/) `[热搜量: 500+]`
-   > *关联焦点报道: What is Covid-19 variant perijove? World Health Organisation monitoring latest strain*
+**5.** [rohit sharma](https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/live-match-blog) `[热搜量: 500+]`
+   > *关联焦点报道: Ind vs SL 2nd ODI LIVE - Gill, Kohli fall but Rohit gets 37th ODI ton*
 
 ---
 
